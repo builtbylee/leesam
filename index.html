@@ -1,1259 +1,492 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Lee Sam — The recruiting leader for the AI era</title>
-  <meta name="description" content="Lee Sam — Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams at category-defining tech companies.">
-  <link rel="canonical" href="https://talentbylee.com">
-  <meta property="og:title" content="Lee Sam — The recruiting leader for the AI era">
-  <meta property="og:description" content="Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams across EMEA.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://talentbylee.com">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a2540'/%3E%3Ctext x='16' y='22' font-family='Inter,sans-serif' font-size='15' font-weight='600' fill='%23fff' text-anchor='middle'%3ELS%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <script>document.documentElement.classList.add('js');</script>
-  <style>
-    /* =========================================================================
-       talentbylee.com — the original Verda-style site (navy, blue, Instrument
-       Sans + Serif) with the scroll-drawn career timeline, the year counter,
-       and the animated results, project rail and photo mosaic.
-       ========================================================================= */
-    :root {
-      --navy: #0a2540;
-      --bg: #ffffff;
-      --bg-2: #f5f8fb;
-      --ink: #0f2540;
-      --ink-2: #4a5a6d;
-      --muted: #4a5a6d;
-      --line: #e3e8ef;
-      --line-2: #cfd8e3;
-      --accent: #2563eb;
-      --accent-ink: #2563eb;
-      --accent-soft: #e8efff;
-      --bar: #b9cdf7;
-      --shadow: 0 32px 70px -50px rgba(10, 37, 64, 0.35);
-      --out: cubic-bezier(0.16, 1, 0.3, 1);
-      --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-      --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-      --display: var(--sans);
-      --serif: "Instrument Serif", Georgia, serif;
-      --mono: var(--sans);
-      color-scheme: light;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; background: var(--bg); }
-    body { margin: 0; overflow-x: hidden; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
-    h1, h2, h3, h4, p, ul, figure, dl, dd { margin: 0; }
-    a { color: inherit; }
-    button { font: inherit; color: inherit; }
-    img { max-width: 100%; display: block; }
-    .mono { font-size: 13px; font-weight: 500; }
-    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
-    .skip { position: absolute; left: -999px; top: 8px; z-index: 100; padding: 8px 12px; border-radius: 6px; background: var(--navy); color: #fff; }
-    .skip:focus { left: 12px; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-    .shell { width: min(1180px, calc(100% - 48px)); margin: 0 auto; position: relative; }
-    section[id] { scroll-margin-top: 84px; }
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lee Sam — The recruiting leader for the AI era</title>
+<meta name="description" content="Lee Sam — Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams at category-defining tech companies.">
+<link rel="canonical" href="https://talentbylee.com">
+<meta property="og:title" content="Lee Sam — The recruiting leader for the AI era">
+<meta property="og:description" content="Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams across EMEA.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://talentbylee.com">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eceef2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314161b'/%3E%3Ctext x='16' y='21.5' font-family='Inter,sans-serif' font-size='14' font-weight='700' fill='%23fff' text-anchor='middle'%3ELS%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ground:#eceef2;--sheet:#fff;--soft:#f3f4f7;--ink:#14161b;--ink2:#474c57;--ink3:#6b717d;--ink4:#a6abb5;--line:#e3e6eb;--line2:#d3d8e0;
+ --b:#2552d9;--b2:#4a74f2;--bi:#2552d9;--bs:#e9eefc;--bl:#b5c5f6;--bg:linear-gradient(#4a74f2,#2552d9);--bgx:linear-gradient(90deg,#4a74f2,#2552d9);--ok:#0c9a6b;--e:cubic-bezier(.2,.8,.2,1);
+ --f:'Geist','Inter',system-ui,sans-serif;--m:'Geist Mono',ui-monospace,monospace;--sh:0 1px 2px rgba(20,22,27,.04),0 24px 60px -40px rgba(20,22,27,.28)}
+*{box-sizing:border-box}html{background:var(--ground);scroll-behavior:smooth}body{margin:0;font:400 16px/1.55 var(--f);color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,figure{margin:0}img{display:block;max-width:100%}button{font:inherit;color:inherit}
+.m{font:500 12px/1.3 var(--m);letter-spacing:.02em;color:var(--ink3)}
+:focus-visible{outline:2px solid var(--b);outline-offset:3px}
 
-    /* ---- top bar ---- */
-    .topbar { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; padding: 0 max(24px, calc((100vw - 1180px) / 2)); background: rgba(255, 255, 255, 0.92); border-bottom: 1px solid var(--line); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; letter-spacing: -0.01em; color: var(--navy); line-height: 1.15; }
-    .brand small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
-    .mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--navy); color: #fff; font-size: 14px; font-weight: 700; }
-    .topbar nav { display: flex; gap: 2px; }
-    .topbar nav a { padding: 7px 11px; border-radius: 8px; text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; transition: color 160ms var(--out), background 160ms var(--out); }
-    .topbar nav a:hover { color: var(--ink); background: var(--bg-2); }
-    .topbar nav a.on { color: var(--accent); font-weight: 600; }
-    .topbar-end { display: flex; align-items: center; gap: 10px; }
-    .cta { display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 8px; background: var(--navy); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 160ms var(--out); }
-    .cta:hover { background: var(--accent); }
-    .navtoggle { display: none; align-items: center; gap: 7px; min-height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--navy); font-size: 13.5px; font-weight: 600; cursor: pointer; }
-    .navtoggle-label { color: var(--muted); font-weight: 500; }
-    .navtoggle svg { transition: transform 160ms var(--out); }
-    .navtoggle[aria-expanded="true"] svg { transform: rotate(180deg); }
-    .mobile-nav { position: fixed; top: 68px; left: 0; right: 0; z-index: 39; display: grid; gap: 2px; padding: 8px; background: #fff; border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(10, 37, 64, 0.55); }
-    .mobile-nav[hidden] { display: none; }
-    .mobile-nav a { display: flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 8px; color: var(--ink); font-size: 15px; font-weight: 500; text-decoration: none; }
-    .mobile-nav a.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* top bar: the brand, a step tracker, one black pill */
+.top{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:72px;padding:0 32px;background:rgba(236,238,242,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-weight:600;line-height:1.15}.brand small{display:block;font-weight:400;font-size:12px;color:var(--ink3)}
+.mk{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--ink);color:#fff;font-size:14px;font-weight:700}
+.trk{display:flex;align-items:center;gap:0}
+.trk a{display:flex;align-items:center;gap:9px;padding:6px 4px;text-decoration:none;color:var(--ink3);font-size:14px;font-weight:500;transition:color .3s var(--e)}
+.trk a u{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink4);text-decoration:none;font:600 11px/1 var(--m);color:var(--ink3);background:var(--ground);transition:all .35s var(--e)}
+.trk a.on{color:var(--ink)}.trk a.on u{border-color:var(--ink);background:var(--ink);color:#fff;box-shadow:0 0 0 4px rgba(20,22,27,.08)}
+.trk a.done u{border-color:var(--ink);background:var(--ink);color:#fff}
+.trk a.done u span{display:none}.trk a.done u::after{content:"";width:8px;height:4px;border:solid #fff;border-width:0 0 2px 2px;transform:rotate(-45deg) translate(1px,-1px)}
+.trk i{display:block;width:46px;height:2px;margin:0 10px;background:var(--line2);border-radius:2px;overflow:hidden}.trk i b{display:block;height:100%;width:0;background:var(--ink);transition:width .5s var(--e)}
+.cta{justify-self:end;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-size:14.5px;font-weight:600;transition:background .2s var(--e)}.cta:hover{background:#000}
 
-    /* ---- hero ---- */
-    .hero { padding: 88px 0 80px; }
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 64px; align-items: end; }
-    h1 { font-weight: 500; font-size: clamp(56px, 8vw, 104px); line-height: 0.95; letter-spacing: -0.045em; color: var(--navy); }
-    .lede { max-width: 720px; margin-top: 24px; font-family: var(--serif); font-size: clamp(22px, 2.4vw, 28px); line-height: 1.35; color: var(--ink); }
-    .thesis { max-width: 640px; margin-top: 22px; }
-    .thesis p { font-size: 17px; color: var(--muted); }
-    .thesis p + p { margin-top: 12px; }
-    .hero-facts { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 48px; border-top: 1px solid var(--line); }
-    .hero-facts > div { padding: 20px 20px 0 0; border-right: 1px solid var(--line); }
-    .hero-facts > div + div { padding-left: 20px; }
-    .hero-facts > div:last-child { border-right: 0; }
-    .hero-facts span { display: block; font-size: 13px; color: var(--muted); }
-    .hero-facts b { display: block; margin-top: 4px; font-weight: 600; font-size: 18px; letter-spacing: -0.015em; line-height: 1.3; color: var(--navy); }
-    .portrait { overflow: hidden; aspect-ratio: 4 / 5; border: 1px solid var(--line); border-radius: 20px; background: var(--bg-2); box-shadow: var(--shadow); }
-    .portrait img { width: 100%; height: 100%; object-fit: cover; }
-    .js .hero [data-load] { animation: fadeUp 900ms var(--out) both; animation-delay: var(--d, 0ms); }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } }
-    .js .portrait { animation: unveil 1200ms var(--out) 300ms both; }
-    @keyframes unveil { from { clip-path: inset(100% 0 0 0 round 20px); } to { clip-path: inset(0 0 0 0 round 20px); } }
-    .js .portrait img { animation: settle 1500ms var(--out) 300ms both; }
-    @keyframes settle { from { transform: scale(1.1); } }
+/* opening: words left, one sheet right */
+.open{display:grid;grid-template-columns:minmax(380px,440px) 1fr;gap:32px;min-height:calc(100vh - 72px);padding:24px 32px 32px}
+.ol{display:flex;flex-direction:column;justify-content:center;padding:0 8px 24px}
+.eb{font:500 12px/1 var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--bi)}
+h1{margin-top:18px;font-weight:600;font-size:clamp(64px,7vw,108px);line-height:.92;letter-spacing:-.06em}
+.lede{margin-top:22px;font-weight:500;font-size:24px;line-height:1.3;letter-spacing:-.02em}
+.th{margin-top:18px;color:var(--ink2);font-size:16.5px}.th+.th{margin-top:10px}
+.go{display:flex;align-items:center;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.btn svg{transition:transform .3s var(--e)}.btn:hover svg{transform:translateY(3px)}
+.go small{font:500 12px var(--m);color:var(--ink3)}
+.glance{position:relative;display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;gap:36px;padding:28px;border-radius:32px;background:var(--sheet);box-shadow:var(--sh);overflow:hidden}
+.por{position:relative;border-radius:22px;overflow:hidden;background:var(--soft)}.por img{width:100%;height:100%;object-fit:cover;animation:settle 1.6s var(--e) both}
+@keyframes settle{from{transform:scale(1.08);filter:saturate(.6)}}
+.por::after{content:"";position:absolute;inset:0;background:var(--sheet);transform-origin:top;animation:wipe 1.1s var(--e) .15s both}@keyframes wipe{to{transform:scaleY(0)}}
+.gl{display:flex;flex-direction:column;padding:8px 8px 4px 0}
+.lab{font-size:14px;color:var(--ink2)}
+.hero-n{font-weight:700;font-size:clamp(84px,8.6vw,132px);line-height:.95;letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+.hero-n.yr{font-size:clamp(64px,6.4vw,100px)}.hero-n small{font-size:.42em;font-weight:600;letter-spacing:-.03em;color:var(--ink3);margin-left:4px}
+.sub{margin-top:10px;font-size:15.5px;line-height:1.4;color:var(--ink)}
+.gstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.gstats div,.stats div,.tiles4 div{padding:14px 16px;border-radius:16px;background:var(--soft)}
+.gstats span,.stats span,.tiles4 span{display:block;font:500 11.5px/1.2 var(--m);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.gstats b,.stats b,.tiles4 b{display:block;margin-top:8px;font-weight:700;font-size:30px;line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+.gstats b.txt{font-size:24px;margin-top:12px}.gstats small,.stats small,.tiles4 small{display:block;margin-top:5px;font-size:13px;line-height:1.35;color:var(--ink3)}
+.recent{margin-top:28px}.recent ol{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:2px}
+.recent li{display:grid;grid-template-columns:112px 1fr auto;align-items:baseline;gap:12px;padding:11px 14px;border-radius:12px;animation:up .7s var(--e) both;animation-delay:calc(.6s + var(--k) * .1s)}
+.recent li:first-child{background:var(--bs)}.recent li:first-child .m{color:var(--bi)}.recent li b{font-weight:600;font-size:15px;letter-spacing:-.01em}.recent li em{font-style:normal;font-size:13px;color:var(--ink3)}
+.strip{margin-top:auto;padding-top:24px}
+.strip .st{position:relative;height:46px;margin-top:12px}
+.strip .st i{position:absolute;top:18px;height:10px;border-radius:5px;background:var(--bl);transform-origin:left;animation:grow .7s var(--e) both;animation-delay:calc(.5s + var(--k) * .11s)}
+.strip .st i.cf{background:var(--bgx)}
+.strip .st em{position:absolute;top:-4px;transform:translateX(-50%);font:500 10.5px/1 var(--m);color:var(--ink3);white-space:nowrap;animation:fade .5s var(--e) both;animation-delay:calc(.7s + var(--k) * .11s)}
+.strip .st em.cf{color:var(--bi)}
+.strip .ax{display:flex;justify-content:space-between;font:500 11px var(--m);color:var(--ink4)}
+.strip .now{position:absolute;top:13px;width:20px;height:20px;margin-left:-10px;border-radius:50%;border:2px solid var(--b);background:#fff;animation:fade .4s var(--e) 1.6s both}
+.strip .now::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--b);animation:ping 2.4s var(--e) 2s infinite}
+@keyframes ping{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}
+@keyframes grow{from{transform:scaleX(0)}}@keyframes fade{from{opacity:0;transform:translate(-50%,6px)}}
+.ol>*{animation:up .9s var(--e) both}.ol>*:nth-child(2){animation-delay:.08s}.ol>*:nth-child(3){animation-delay:.16s}.ol>*:nth-child(4){animation-delay:.22s}.ol>*:nth-child(5){animation-delay:.28s}.ol>*:nth-child(6){animation-delay:.34s}.ol>*:nth-child(7){animation-delay:.4s}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
 
-    /* ---- the journey: everything the thread passes through ---- */
-    .journey { position: relative; }
-    .thread { position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; }
-    .thread .base { fill: none; stroke: var(--line-2); stroke-width: 1.5; stroke-dasharray: 2 6; stroke-linecap: round; }
-    .thread .ink { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; }
-    .thread .node { fill: #fff; stroke: var(--line-2); stroke-width: 1.5; transition: fill 400ms var(--out), stroke 400ms var(--out), r 500ms var(--spring); }
-    .thread .node.lit { fill: var(--accent); stroke: var(--accent); }
-    .thread .pen { fill: var(--accent); }
-    .thread .pen-halo { fill: var(--accent); opacity: 0.15; }
-    .thread .end { fill: #fff; stroke: var(--line-2); stroke-width: 2; transition: fill 400ms var(--out), stroke 400ms var(--out); }
-    .thread .end.lit { fill: var(--accent); stroke: var(--accent); }
-    .thread .end-ring { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
-    .thread .end.lit + .end-ring { animation: ping 2.4s var(--out) infinite; }
-    @keyframes ping { from { transform: scale(0.6); opacity: 0.6; } to { transform: scale(2.4); opacity: 0; } }
-    .lane { padding-left: 88px; }
-    .sec { position: relative; padding: 88px 0; border-top: 1px solid var(--line); }
-    .sec.alt { background: var(--bg-2); border-bottom: 1px solid var(--line); }
-    .sec.alt + .sec { border-top: 0; }
-    .head { display: grid; grid-template-columns: 64px 1fr; gap: 0 24px; align-items: start; margin-bottom: 44px; max-width: 900px; }
-    .head .num { grid-row: 1 / span 2; padding-top: 12px; font-size: 14px; font-weight: 500; color: var(--accent); }
-    h2 { font-weight: 600; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.08; letter-spacing: -0.03em; color: var(--navy); }
-    .head p { margin-top: 14px; max-width: 66ch; font-size: 17px; color: var(--muted); }
+/* the story: steps on the left, one sticky sheet on the right */
+.sec{position:relative;padding:0 32px}
+.pin{display:grid;grid-template-columns:minmax(380px,440px) minmax(0,1fr);gap:32px;height:calc(100vh - 72px);padding:12px 0 24px}
+.lp{display:flex;flex-direction:column;min-height:0;padding:0 8px}
+.sh{padding:28px 0 6px}
+.vp{position:relative;flex:1;min-height:0;margin-top:18px;overflow:hidden}
+.track{display:flex;gap:32px;height:100%;transition:transform .65s var(--e)}
+.ctl{display:flex;align-items:center;gap:10px;padding-top:14px;border-top:1px solid var(--line2)}
+.arw{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer;transition:background .2s var(--e),opacity .2s var(--e),transform .2s var(--e)}
+.arw:hover{background:var(--b)}.arw:active{transform:scale(.94)}.arw:disabled{opacity:.18;cursor:default;background:var(--ink)}
+.ctr{white-space:nowrap;margin-left:6px;font:500 13px var(--m);color:var(--ink3)}.ctr b{font:700 17px var(--f);color:var(--ink)}
+.dots{display:flex;gap:2px;margin-left:4px}.dots button{width:12px;height:44px;border:0;padding:0;background:none;cursor:pointer;position:relative}
+.dots button::after{content:"";position:absolute;left:3px;top:19px;width:6px;height:6px;border-radius:3px;background:var(--line2);transition:all .35s var(--e)}
+.dots button.on::after{left:0;width:12px;background:var(--ink)}
+.hint{white-space:nowrap;margin-left:auto;font:500 11.5px var(--m);color:var(--ink4)}
+@media (min-width:1080px) and (min-height:640px){html{scroll-snap-type:y mandatory;scroll-padding-top:72px}.open,.sec,.final{scroll-snap-align:start}.sec{height:calc(100vh - 72px)}}
+.sh h2{margin-top:14px;font-weight:600;font-size:44px;line-height:1.02;letter-spacing:-.05em}
+.sh p:not(.eb){margin-top:14px;color:var(--ink2);font-size:16.5px}
+.step{flex:0 0 100%;height:100%;overflow-y:auto;padding:4px 4px 16px 0;opacity:.25;transition:opacity .5s var(--e);scrollbar-width:thin}.step.on{opacity:1}
+.co{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.lg{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line),0 6px 14px -10px rgba(20,22,27,.4);overflow:hidden}
+.lg img{width:100%;height:100%;object-fit:contain;padding:6px}
+.co h3{font-weight:600;font-size:28px;letter-spacing:-.04em;line-height:1.05}
+.pill{display:inline-block;margin-left:auto;padding:6px 11px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;white-space:nowrap}
+.when{color:var(--bi)}.when b{font-weight:600}
+.step h4{margin-top:6px;font-weight:600;font-size:22px;letter-spacing:-.03em;line-height:1.2}
+.meta{margin-top:3px;font-size:14px;color:var(--ink3)}
+.sum{margin-top:12px;color:var(--ink2);font-size:16px}.sum+.sum{margin-top:10px}
+details{margin-top:14px}
+summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary i{position:relative;width:22px;height:22px;border-radius:50%;background:var(--ink);transition:background .2s var(--e)}
+summary i::before,summary i::after{content:"";position:absolute;left:6px;top:10px;width:10px;height:2px;border-radius:2px;background:#fff}summary i::after{transform:rotate(90deg);transition:transform .35s var(--e)}
+details[open] summary i::after{transform:none}summary:hover i{background:var(--b)}
+details ul{display:grid;gap:8px;padding:4px 0 0;list-style:none}
+details li{position:relative;padding-left:16px;font-size:14.5px;color:var(--ink2)}details li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--b)}
+.note{margin-top:12px;padding:12px 14px;border-radius:12px;background:#fff;font-size:14.5px;color:var(--ink2)}.note b{color:var(--ink)}
 
-    .js [data-reveal] { opacity: 0; transform: translateY(24px); transition: opacity 900ms var(--out), transform 1100ms var(--out); transition-delay: calc(var(--i, 0) * 80ms); }
-    .js [data-reveal].in { opacity: 1; transform: none; }
+.stage{min-height:0;height:100%}
+.sheet{position:relative;height:100%;border-radius:32px;background:var(--sheet);box-shadow:var(--sh);overflow:hidden}
+.scene{position:absolute;inset:0;padding:32px 36px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .45s var(--e),transform .55s var(--e),visibility 0s .5s}
+.scene.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s var(--e) .08s,transform .6s var(--e) .08s,visibility 0s}
+.sh-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px 24px}
+.stats{display:flex;gap:10px}.stats div{min-width:150px}
+.swap{animation:sw .45s var(--e)}@keyframes sw{from{opacity:0;transform:translateY(8px)}}
 
-    /* ---- career ---- */
-    .career { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 56px; align-items: start; }
-    .odo { position: sticky; top: 120px; }
-    .odo-year { display: flex; font-weight: 600; font-size: 88px; line-height: 1; letter-spacing: -0.045em; color: var(--navy); }
-    .odo-digit { position: relative; display: inline-block; height: 1em; overflow: hidden; }
-    .odo-digit > span { display: block; transition: transform 800ms var(--out); }
-    .odo-digit > span > span { display: block; height: 1em; }
-    .odo-digit:nth-child(n+3) { color: var(--accent); }
-    .odo-co { margin-top: 14px; color: var(--muted); transition: opacity 300ms var(--out); }
-    .odo-bar { position: relative; height: 3px; margin-top: 24px; border-radius: 3px; background: var(--line); overflow: hidden; }
-    .odo-bar i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--accent); transition: width 800ms var(--out); }
-    .odo-range { display: flex; justify-content: space-between; margin-top: 8px; color: var(--muted); }
+/* career chart: one row per company, newest at the top */
+.gantt{position:relative;flex:1;display:grid;grid-template-rows:28px repeat(var(--rows),1fr);margin-top:22px;min-height:0}
+.gx{position:relative;margin-left:210px;border-bottom:1px solid var(--line)}
+.gx span{position:absolute;top:4px;transform:translateX(-50%);font:500 11px var(--m);color:var(--ink4)}
+.grow{position:relative;display:grid;grid-template-columns:34px 166px 1fr;gap:10px;align-items:center;z-index:1}
+.grow .lg{width:30px;height:30px;flex-basis:30px}.grow .lg img{padding:4px}
+.grow b{font-size:14.5px;font-weight:500;color:var(--ink3);transition:color .3s var(--e)}
+.gtrack{position:relative;height:100%}
+.gtrack::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed var(--line)}
+.gbar{position:absolute;top:50%;height:14px;margin-top:-7px;border-radius:7px;background:#d9dee6;transform-origin:left;transition:background .4s var(--e),height .4s var(--e),margin .4s var(--e)}
+.scene.on .gbar{animation:grow .7s var(--e) both;animation-delay:calc(var(--k) * 55ms)}
+.grow.on b{color:var(--ink);font-weight:600}
+.grow.on .gbar{background:var(--bl)}
+.grow.on .gbar.on{background:var(--bgx);height:20px;margin-top:-10px;border-radius:10px}
+.gsel{position:absolute;left:-12px;right:-12px;top:0;height:0;border-radius:14px;background:var(--soft);transition:transform .5s var(--e),height .5s var(--e);z-index:0}
 
-    .chapter { padding: 40px 0 48px; border-top: 1px solid var(--line); }
-    .chapter:first-child { border-top: 0; padding-top: 0; }
-    .ch-head { display: flex; align-items: center; gap: 18px; }
-    .ch-head h3 { font-weight: 600; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.08; letter-spacing: -0.03em; color: var(--navy); }
-    .ch-head p { margin-top: 4px; color: var(--muted); }
-    .logo { position: relative; display: inline-grid; place-items: center; flex: 0 0 52px; width: 52px; height: 52px; overflow: hidden; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 1px var(--line); font-size: 12px; font-weight: 700; }
-    .logo img { width: 100%; height: 100%; object-fit: contain; padding: 7px; }
-    .logo-cloudflare img, .logo-okta img, .logo-snap img, .logo-hp img { padding: 4px; }
-    .logo-fallback { display: none; }
-    .logo img[hidden] + .logo-fallback { display: inline; }
-    .roles { display: grid; gap: 36px; margin-top: 30px; padding-left: 70px; }
-    .role-when { font-weight: 600; color: var(--accent); }
-    .role h4 { margin-top: 6px; font-weight: 600; font-size: 23px; letter-spacing: -0.02em; line-height: 1.2; color: var(--navy); }
-    .role-meta { margin-top: 4px; font-size: 14.5px; color: var(--muted); }
-    .role-sum { max-width: 64ch; margin-top: 14px; color: var(--ink-2); }
-    .proofs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: 22px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .proofs > div { padding: 16px 18px 14px 0; }
-    .proofs > div + div { padding-left: 18px; border-left: 1px solid var(--line); }
-    .proofs dt { font-weight: 600; font-size: 28px; line-height: 1.1; letter-spacing: -0.035em; color: var(--navy); }
-    .proofs dd { margin-top: 4px; font-size: 14px; color: var(--muted); }
-    .more { margin-top: 14px; }
-    .more summary { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0 4px 0 0; font-weight: 600; font-size: 15.5px; cursor: pointer; list-style: none; }
-    .more summary::-webkit-details-marker { display: none; }
-    .more summary i { position: relative; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); transition: transform 400ms var(--out), background 200ms var(--out); }
-    .more summary i::before, .more summary i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 10px; height: 2px; margin: -1px 0 0 -5px; border-radius: 2px; background: var(--accent); }
-    .more summary i::after { transform: rotate(90deg); transition: transform 400ms var(--out); }
-    .more[open] summary i::after { transform: rotate(0); }
-    .more summary:hover i { background: #d8e3ff; }
-    .more-body { padding: 8px 0 6px; }
-    .js .more[open] .more-body { animation: fadeUp 500ms var(--out); }
-    .more ul { display: grid; gap: 10px; padding: 0; list-style: none; }
-    .more li { position: relative; max-width: 70ch; padding-left: 18px; font-size: 15px; color: var(--ink); }
-    .more li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-    .note { max-width: 70ch; margin-top: 16px; padding: 16px 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-2); font-size: 16px; color: var(--ink-2); }
-    .note b { color: var(--ink); }
+/* results */
+.bars{flex:1;display:flex;align-items:flex-end;gap:22px;padding:26px 6% 0;min-height:0}
+.bc{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
+.bc i{display:block;width:100%;height:calc(var(--h) * .78%);border-radius:14px 14px 4px 4px;background:var(--bl);transform-origin:bottom}
+.bc.pk i{background:var(--bg)}.bc b{font-weight:700;font-size:26px;letter-spacing:-.04em;margin-bottom:10px}.bc span{margin-top:10px;font:500 12px var(--m);color:var(--ink3)}
+.scene.on .bc i{animation:rise .9s var(--e) both;animation-delay:calc(.15s + var(--k) * .12s)}@keyframes rise{from{transform:scaleY(0)}}
+.scene.on .bc b{animation:up .6s var(--e) both;animation-delay:calc(.5s + var(--k) * .12s)}
+.split{margin-top:0}.sb{position:relative;display:flex;height:56px;margin-top:12px;border-radius:14px;overflow:hidden;gap:3px}
+.sb i{display:flex;align-items:center;width:calc(var(--w) * 1%);height:100%}
+.sb .d{background:var(--bgx);color:#fff;padding-left:18px;font-weight:600;font-size:14px;font-style:normal}.sb .a{background:#f2a600}
+.scene.on .sb .d{animation:grow 1s var(--e) .1s both}
+.sbk{margin-top:10px;font-size:14.5px;color:var(--ink2)}.sbk b{color:var(--ink)}
+.qb{margin:auto 0}.sb{height:72px!important}.tiles4{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.scene.on .tiles4 div{animation:up .6s var(--e) both}.scene.on .tiles4 div:nth-child(2){animation-delay:.08s}.scene.on .tiles4 div:nth-child(3){animation-delay:.16s}
+.lc{flex:1;width:100%;min-height:0;margin-top:18px;overflow:visible}
+.lc line{stroke:var(--line)}.lc text{font:500 11px var(--m);fill:var(--ink4)}.lc .xl{text-anchor:middle}
+.lc .ar{fill:var(--b);opacity:.07}.lc .cv{fill:none;stroke:var(--b);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0}
+.lc .pt{fill:#fff;stroke:var(--b);stroke-width:2.5}.lc .pt.last{fill:var(--b)}
+.lc .vl{text-anchor:middle;font:600 13px var(--f);fill:var(--ink)}
+.scene.on .lc .cv{animation:draw 1.4s var(--e) .15s both}@keyframes draw{from{stroke-dashoffset:1}}
+.scene.on .lc .pt,.scene.on .lc .vl{animation:pop .4s var(--e) both;animation-delay:calc(.2s + var(--k) * .16s)}@keyframes pop{from{opacity:0}}
+.rep{margin-top:30px}
+.rr{display:grid;grid-template-columns:200px 1fr 120px;gap:20px;align-items:center;min-height:62px;padding:0 14px;border-radius:14px}
+.rr:hover{background:var(--soft)}.rr b{font-weight:600;font-size:15px}
+.rt{position:relative;height:24px}.rt::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px solid var(--line)}
+.rt i{position:absolute;top:50%}
+.rl{left:calc(var(--ra) * 1%);width:calc((var(--rb) - var(--ra)) * 1%);height:4px;margin-top:-2px;border-radius:4px;background:var(--bgx);transform-origin:left}
+.scene.on .rl{animation:grow 1s var(--e) both;animation-delay:calc(.15s + var(--k) * .12s)}
+.rd{width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%}.rd.f{left:calc(var(--ra) * 1%);background:#fff;border:2px solid var(--b)}.rd.t{left:calc(var(--rb) * 1%);background:var(--b)}
+.rd.mid{left:calc(var(--rm) * 1%);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;background:#fff;border:2px solid var(--ink3)}
+.rv{text-align:right;font-weight:700;font-size:17px;letter-spacing:-.02em}.rv small{font-weight:400;font-size:13px;color:var(--ink3)}
+.rax{display:grid;grid-template-columns:200px 1fr 120px;gap:20px;padding:6px 14px 0}.rax div{position:relative;height:16px}.rax div span{position:absolute;transform:translateX(-50%);font:500 11px var(--m);color:var(--ink4)}
+.foot{margin-top:18px;padding:0 14px;font-size:13px;color:var(--ink3)}
+.aw{margin:auto;text-align:center}.awm{display:grid;place-items:center;width:132px;height:132px;margin:0 auto 26px;border-radius:36px;background:var(--soft)}
+.awm img{width:76px;height:76px;object-fit:contain}.scene.on .awm{animation:land .9s cubic-bezier(.3,1.4,.5,1) both}@keyframes land{from{transform:scale(.6) rotate(-8deg);opacity:0}}
+.awt{margin-top:8px;font-weight:700;font-size:56px;letter-spacing:-.05em;line-height:1}.pill.dk{margin:20px auto 0}
 
-    /* ---- results: the original layout, with the animated graphics ---- */
-    .stat-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 0.85fr); gap: 48px; align-items: end; padding: 32px; border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: var(--shadow); }
-    .stat-card.wim { align-items: center; }
-    .eyebrow { font-size: 14px; color: var(--muted); }
-    .eyebrow b { font-weight: 600; color: var(--accent); }
-    .huge { margin-top: 12px; font-weight: 600; font-size: clamp(64px, 8vw, 104px); line-height: 0.95; letter-spacing: -0.045em; color: var(--navy); font-variant-numeric: tabular-nums; }
-    .huge .u { margin-left: 2px; font-size: 0.5em; font-weight: 500; letter-spacing: -0.02em; color: var(--muted); }
-    .big-label, .wim-label { max-width: 46ch; margin-top: 14px; font-size: 16px; color: var(--muted); }
-    .bars { display: flex; align-items: flex-end; gap: 10px; height: 200px; margin-top: 36px; border-bottom: 1px solid var(--line); }
-    .bar { position: relative; flex: 1; min-height: 8px; border-radius: 8px 8px 0 0; background: var(--bar); }
-    .bar.peak { background: var(--accent); }
-    .bar b { position: absolute; top: -26px; left: 0; right: 0; text-align: center; font-weight: 600; font-size: 16px; letter-spacing: -0.01em; color: var(--navy); }
-    .bar-labels { display: flex; gap: 10px; margin-top: 8px; }
-    .bar-labels span { flex: 1; text-align: center; font-size: 12.5px; color: var(--muted); }
-    .yoy { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 7px 13px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 13.5px; }
+/* projects: the device is the picture */
+.hero-t{margin-top:6px;font-weight:700;font-size:52px;letter-spacing:-.05em;line-height:1}
+.pc{display:flex;align-items:baseline;gap:6px;font:500 13px var(--m);color:var(--ink3)}.pc b{font:700 30px var(--f);color:var(--ink);letter-spacing:-.04em}
+.devs{container-type:size;position:relative;flex:1;margin-top:22px;border-radius:22px;background:var(--soft);overflow:hidden;min-height:0}
+.dev{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateY(24px) scale(.98);transition:opacity .45s var(--e),transform .6s var(--e)}
+.dev.on{opacity:1;transform:none}
+.bw{width:min(88cqw,calc((90cqh - 40px) * 1.7));border-radius:14px;background:#fff;box-shadow:0 0 0 1px var(--line),0 30px 60px -36px rgba(20,22,27,.45);overflow:hidden}
+.bb{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid var(--line);font:500 12px var(--m);color:var(--ink3)}.bb i{width:8px;height:8px;border-radius:50%;background:var(--line2)}.bb span{margin-left:8px}
+.bs{position:relative;aspect-ratio:16/9.4}.bs img,.pp img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s var(--e)}
+.bs img{object-fit:contain;object-position:top}.bs img.on,.pp img.on{opacity:1}
+.dev.phone{gap:4%}.ph{height:84%;aspect-ratio:9/19.5;padding:6px;border-radius:30px;background:#0b0d12;box-shadow:0 30px 50px -30px rgba(20,22,27,.6);transform:translateY(30px);opacity:0;transition:transform .7s var(--e),opacity .5s var(--e);transition-delay:calc(var(--k) * 90ms)}
+.dev.phone.on .ph{transform:none;opacity:1}
+.ps{width:100%;height:100%;border-radius:24px;overflow:hidden;background:#000}.ps img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pp{position:absolute;inset:5%;border-radius:18px;overflow:hidden}.pp img{object-fit:cover}
 
-    .figures { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 32px; border-top: 1px solid var(--line); }
-    .figure { display: flex; flex-direction: column; gap: 8px; padding: 24px 22px 8px 0; border-right: 1px solid var(--line); }
-    .figure + .figure { padding-left: 22px; }
-    .figure:last-child { border-right: 0; }
-    .figure .stat-year { font-size: 13px; font-weight: 600; color: var(--accent); }
-    .figure strong { font-weight: 600; font-size: 44px; line-height: 1; letter-spacing: -0.04em; color: var(--navy); font-variant-numeric: tabular-nums; }
-    .figure strong .u { margin-left: 2px; font-size: 0.5em; font-weight: 500; color: var(--muted); }
-    .figure p { font-size: 14px; color: var(--muted); }
-    .stats-divider { height: 1px; margin: 72px 0 56px; background: var(--line); }
+/* beyond */
+.scene[data-scene=beyond]{padding:20px}
+.mos{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,1fr);gap:10px;min-height:0}
+.mos figure{position:relative;border-radius:18px;overflow:hidden;background:var(--soft)}.mos figure.f{grid-column:span 2;grid-row:span 2}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--e)}.mos figure:hover img{transform:scale(1.05)}
+.mos figcaption{position:absolute;left:10px;bottom:10px;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.94);font-size:12.5px;font-weight:600}
+.scene.on .mos figure{animation:tile .7s var(--e) both;animation-delay:calc(var(--k) * 70ms)}@keyframes tile{from{opacity:0;transform:scale(.94)}}
+.mos figure:nth-child(n+6){grid-row:3}
 
-    .lc { display: block; width: 100%; height: auto; overflow: visible; }
-    .lc .grid line { stroke: var(--line); stroke-width: 1; }
-    .lc .grid text, .lc .xl text { fill: var(--muted); font-family: var(--sans); font-size: 12px; }
-    .lc .area { fill: var(--accent); opacity: 0.07; }
-    .lc .curve { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-    .lc .pt { fill: #fff; stroke: var(--accent); stroke-width: 2.5; }
-    .lc .pt.last { fill: var(--accent); }
-    .lc .val { fill: var(--navy); font-family: var(--sans); font-weight: 600; font-size: 13px; }
-
-    .rep { margin-top: 32px; padding: 28px 32px; border: 1px solid var(--line); border-radius: 20px; background: #fff; }
-    .rep h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; color: var(--navy); }
-    .rep h3 small { display: block; margin-top: 2px; font-size: 14px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
-    .rep-rows { display: grid; gap: 4px; margin-top: 24px; }
-    .rep-row { display: grid; grid-template-columns: 200px minmax(0, 1fr) 130px; gap: 20px; align-items: center; min-height: 48px; padding: 0 12px; border-radius: 10px; font-size: 14px; transition: background 200ms var(--out); }
-    .rep-row:hover { background: var(--bg-2); }
-    .rep-row > span:first-child { font-weight: 600; color: var(--navy); }
-    .rep-track { position: relative; height: 20px; }
-    .rep-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--line); }
-    .rep-track i { position: absolute; top: 50%; display: block; }
-    .rep-line { left: calc(var(--a) * 1%); width: calc((var(--b) - var(--a)) * 1%); height: 3px; margin-top: -1.5px; border-radius: 3px; background: var(--accent); transform-origin: left; }
-    .js .rep .rep-line { transform: scaleX(0); transition: transform 1000ms var(--out); transition-delay: calc(var(--k) * 120ms); }
-    .js .rep.in .rep-line { transform: none; }
-    .rep-dot { width: 10px; height: 10px; margin: -5px 0 0 -5px; border-radius: 50%; }
-    .rep-dot.from { left: calc(var(--a) * 1%); background: #fff; border: 2px solid var(--accent); }
-    .rep-dot.to { left: calc(var(--b) * 1%); background: var(--accent); }
-    .rep-dot.mid { left: calc(var(--m) * 1%); width: 8px; height: 8px; margin: -4px 0 0 -4px; background: #fff; border: 2px solid var(--muted); }
-    .rep-vals { text-align: right; font-weight: 600; font-size: 15px; color: var(--navy); font-variant-numeric: tabular-nums; }
-    .rep-vals small { font-weight: 400; font-size: 12.5px; color: var(--muted); }
-    .rep-note { max-width: 80ch; margin-top: 16px; padding-left: 12px; font-size: 13.5px; color: var(--muted); }
-    .rep-axis { display: grid; grid-template-columns: 200px minmax(0, 1fr) 130px; gap: 20px; padding: 0 12px; margin-top: 6px; font-size: 12px; color: var(--muted); }
-    .rep-axis div { position: relative; height: 16px; }
-    .rep-axis div span { position: absolute; left: calc(var(--t) * 1%); transform: translateX(-50%); }
-
-    .stats-note { max-width: 78ch; margin-top: 28px; padding-left: 18px; border-left: 2px solid var(--accent); font-size: 15px; color: var(--muted); }
-    .stats-note b { font-weight: 600; color: var(--navy); }
-    .award { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 20px; align-items: center; margin-top: 48px; padding: 22px 24px; border: 1px solid var(--line); border-radius: 16px; background: #fff; }
-    .award-mark { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 12px; background: var(--bg-2); }
-    .award-mark img { width: 36px; height: 36px; object-fit: contain; }
-    .award-meta { font-size: 13px; color: var(--muted); }
-    .award-meta b { font-weight: 600; color: var(--accent); }
-    .award h3 { margin-top: 2px; font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; color: var(--navy); }
-    .award p.award-desc { max-width: 60ch; margin-top: 4px; font-size: 14.5px; color: var(--muted); }
-    .award-pill { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg-2); font-size: 13px; font-weight: 600; color: var(--navy); white-space: nowrap; }
-
-    /* ---- built with AI: a rail ---- */
-    .rail-wrap { position: relative; }
-    .rail { display: flex; align-items: flex-start; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; padding: 4px 0 30px; margin-right: calc((100vw - min(1180px, 100vw - 48px)) / -2); padding-right: 48px; scrollbar-width: none; cursor: grab; }
-    .rail::-webkit-scrollbar { display: none; }
-    .rail.dragging { cursor: grabbing; scroll-snap-type: none; }
-    .rail.dragging * { pointer-events: none; }
-    .card { flex: 0 0 min(640px, 86vw); scroll-snap-align: start; display: flex; flex-direction: column; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 30px 60px -50px rgba(14, 17, 22, 0.4); overflow: hidden; transition: transform 500ms var(--out), box-shadow 500ms var(--out); }
-    .card:hover { transform: translateY(-6px); box-shadow: 0 0 0 1px var(--line-2), 0 40px 70px -45px rgba(14, 17, 22, 0.45); }
-    .shot { position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 10.4; padding: 0; border: 0; background: var(--bg-2); overflow: hidden; cursor: zoom-in; font: inherit; color: inherit; }
-    .shot span { display: block; }
-    .shot img { transition: opacity 500ms var(--out); }
-    .browser { width: 93%; border-radius: 12px; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 20px 40px -24px rgba(14, 17, 22, 0.35); overflow: hidden; }
-    .shot .browser-bar { display: flex; align-items: center; gap: 5px; padding: 8px 12px; border-bottom: 1px solid var(--line); font-size: 11.5px; color: var(--muted); text-align: left; }
-    .shot .browser-bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--line-2); }
-    .shot .browser-bar span { margin-left: 8px; }
-    .browser-stage { position: relative; aspect-ratio: 16 / 9.4; background: #fff; }
-    .browser-stage img, .photo-stage img, .phone-screen img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
-    .browser-stage img { object-fit: contain; object-position: top; }
-    .browser-stage img.on, .photo-stage img.on, .phone-screen img.on { opacity: 1; }
-    .shot .photo-stage { position: absolute; inset: 0; }
-    .photo-stage img { object-fit: cover; }
-    .shot .phones { position: absolute; inset: 5% 4%; display: flex; align-items: center; justify-content: center; gap: 3.5%; }
-    .phone { flex: none; height: 100%; aspect-ratio: 9 / 19.5; padding: 5px; border-radius: 24px; background: #0a0d12; box-shadow: 0 20px 34px -22px rgba(14, 17, 22, 0.55); transition: transform 600ms var(--out); }
-    .phone:nth-child(2) { transition-delay: 40ms; }
-    .phone:nth-child(3) { transition-delay: 80ms; }
-    @media (hover: hover) and (min-width: 641px) { .card:hover .phone { transform: translateY(-4px); } }
-    .shot .phone-screen { position: relative; width: 100%; height: 100%; border-radius: 19px; overflow: hidden; background: #000; }
-    .phone-screen img { object-fit: contain; object-position: top; }
-    .shot .pips { position: absolute; left: 50%; bottom: 10px; display: flex; gap: 6px; transform: translateX(-50%); }
-    .pips i { width: 6px; height: 6px; border-radius: 999px; background: rgba(14, 17, 22, 0.2); transition: width 400ms var(--out), background 300ms var(--out); }
-    .pips i.on { width: 18px; background: var(--accent); }
-    .shot .zoom { position: absolute; right: 14px; top: 14px; width: 38px; height: 38px; border-radius: 50%; background: rgba(255, 255, 255, 0.94); box-shadow: 0 6px 16px -8px rgba(14, 17, 22, 0.5); opacity: 0; transform: scale(0.8); transition: opacity 250ms var(--out), transform 350ms var(--spring); }
-    .shot .zoom::before { content: ""; position: absolute; left: 11px; top: 11px; width: 11px; height: 11px; border: 2px solid var(--ink); border-radius: 50%; }
-    .shot .zoom::after { content: ""; position: absolute; left: 22px; top: 25px; width: 7px; height: 2px; border-radius: 2px; background: var(--ink); transform: rotate(45deg); }
-    .shot:hover .zoom, .shot:focus-visible .zoom { opacity: 1; transform: none; }
-    .shot:focus-visible { outline-offset: -3px; }
-    @media (hover: none) { .shot .zoom { opacity: 1; transform: none; } }
-    .card-body { padding: 26px 28px 30px; }
-    .card-meta { font-size: 14px; color: var(--muted); }
-    .card-meta b { font-weight: 600; color: var(--accent); }
-    .card h3 { margin-top: 10px; font-weight: 600; font-size: 28px; letter-spacing: -0.03em; line-height: 1.08; color: var(--navy); }
-    .card p:not(.card-meta) { margin-top: 12px; font-size: 16px; line-height: 1.6; color: var(--muted); }
-    .rail-controls { display: flex; align-items: center; gap: 20px; margin-top: 18px; }
-    .rail-progress { position: relative; flex: 1; height: 2px; border-radius: 2px; background: var(--line); overflow: hidden; }
-    .rail-progress i { position: absolute; left: 0; top: 0; bottom: 0; width: 20%; border-radius: 2px; background: var(--ink); }
-    .rail-btn { display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border: 1px solid var(--line-2); border-radius: 50%; background: #fff; cursor: pointer; transition: background 200ms var(--out), border-color 200ms var(--out), color 200ms var(--out), transform 300ms var(--spring); }
-    .rail-btn:hover { background: var(--ink); border-color: var(--ink); color: #fff; transform: scale(1.05); }
-    .rail-btn:disabled { opacity: 0.35; pointer-events: none; }
-
-    /* ---- beyond work ---- */
-    .beyond-text p { max-width: 60ch; font-size: 17px; line-height: 1.6; color: var(--muted); }
-    .beyond-text p + p { margin-top: 16px; }
-    .beyond-text { padding-left: 88px; }
-    .tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 48px; }
-    .tile { position: relative; margin: 0; aspect-ratio: 1; border-radius: 18px; overflow: hidden; background: var(--bg-2); }
-    .tile.feature { grid-column: span 2; grid-row: span 2; }
-    .tile button { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
-    .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--out); }
-    .tile:hover img { transform: scale(1.05); }
-    .tile button:focus-visible { outline-offset: -3px; }
-    .tile figcaption { position: absolute; left: 12px; bottom: 12px; padding: 7px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.94); font-size: 13.5px; font-weight: 600; pointer-events: none; }
-
-    /* ---- viewer: screens and photos at full size ---- */
-    .viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(10, 37, 64, 0.97); color: #fff; }
-    .viewer::backdrop { background: transparent; }
-    .viewer[open] { animation: v-in 300ms var(--out); }
-    @keyframes v-in { from { opacity: 0; } }
-    .viewer-in { position: relative; display: grid; place-items: center; height: 100%; padding: 72px 96px 40px; }
-    .viewer figure { display: grid; justify-items: center; gap: 16px; max-width: 100%; margin: 0; }
-    .viewer img { display: block; max-width: min(1280px, 100%); max-height: calc(100dvh - 180px); border-radius: 12px; object-fit: contain; }
-    .viewer figcaption { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; align-items: baseline; max-width: 70ch; font-size: 15px; text-align: center; }
-    .viewer figcaption .mono { color: #9aa3b2; }
-    .v-btn { position: absolute; display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: rgba(255, 255, 255, 0.12); color: #fff; font: 20px/1 var(--sans); cursor: pointer; transition: background 200ms var(--out); }
-    .v-btn:hover { background: rgba(255, 255, 255, 0.24); }
-    .v-btn:focus-visible { outline-color: #fff; }
-    .v-btn[hidden] { display: none; }
-    .v-close { top: 18px; right: 18px; }
-    .v-prev { left: 24px; top: 50%; margin-top: -26px; }
-    .v-next { right: 24px; top: 50%; margin-top: -26px; }
-
-    /* ---- contact ---- */
-    .final { padding: 104px 0; background: var(--navy); color: #fff; }
-    .final h2 { font-weight: 500; font-size: clamp(56px, 8vw, 104px); line-height: 0.95; letter-spacing: -0.045em; color: #fff; }
-    .final h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: #8fb0ff; }
-    .final p { max-width: 60ch; margin: 24px 0 32px; font-size: 17px; color: #b9c6d8; }
-    .button-row { display: flex; flex-wrap: wrap; gap: 12px; }
-    .button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid transparent; border-radius: 10px; background: #fff; color: var(--navy); font-size: 15px; font-weight: 600; text-decoration: none; cursor: pointer; transition: background 160ms var(--out); }
-    .button:hover { background: var(--accent-soft); }
-    .button.secondary { border-color: rgba(255, 255, 255, 0.28); background: transparent; color: #fff; }
-    .button.secondary:hover { background: rgba(255, 255, 255, 0.08); }
-    .final a:focus-visible, .final button:focus-visible { outline-color: #8fb0ff; }
-
-    /* ---- responsive ---- */
-    @media (max-width: 1100px) {
-      .career { grid-template-columns: 170px minmax(0, 1fr); gap: 40px; }
-      .odo-year { font-size: 68px; }
-      .rep-row, .rep-axis { grid-template-columns: 160px minmax(0, 1fr) 120px; }
-    }
-    @media (max-width: 1040px) {
-      .hero-grid { grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; }
-      .stat-card { grid-template-columns: 1fr; gap: 24px; }
-      .figures { grid-template-columns: 1fr 1fr; column-gap: 32px; }
-      .figure, .figure + .figure { padding: 20px 0; border-right: 0; border-bottom: 1px solid var(--line); }
-    }
-    @media (max-width: 980px) {
-      .hero-grid { grid-template-columns: 1fr; }
-      .portrait { max-width: 420px; }
-    }
-    @media (max-width: 900px) {
-      .career { grid-template-columns: 1fr; }
-      .odo { display: none; }
-    }
-    @media (max-width: 860px) {
-      .topbar nav { display: none; }
-      .navtoggle { display: inline-flex; }
-    }
-    @media (min-width: 861px) { .mobile-nav { display: none !important; } }
-    @media (max-width: 640px) {
-      .shell { width: min(100% - 32px, 1180px); }
-      .topbar { padding-inline: 16px; }
-      .brand small, .navtoggle-label { display: none; }
-      .hero { padding: 56px 0; }
-      .sec { padding: 64px 0; }
-      .final { padding: 72px 0; }
-      .head { grid-template-columns: 1fr; margin-bottom: 32px; }
-      .head .num { grid-row: auto; padding: 0 0 8px; }
-      .beyond-text { padding-left: 0; }
-      .hero-facts, .figures { grid-template-columns: 1fr; }
-      .hero-facts > div, .hero-facts > div + div { padding: 16px 0; border-right: 0; border-bottom: 1px solid var(--line); }
-      .lane { padding-left: 30px; }
-      .roles { padding-left: 0; }
-      .proofs > div { padding: 12px 10px 10px 0; }
-      .proofs > div + div { padding-left: 10px; }
-      .proofs dt { font-size: 19px; }
-      .proofs dd { font-size: 12.5px; line-height: 1.35; }
-      .stat-card { padding: 24px 20px; }
-      .rep { padding: 22px 20px; }
-      .rep-row { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; padding: 10px 12px; }
-      .rep-track { grid-column: 1 / -1; order: 2; }
-      .rep-axis { grid-template-columns: 1fr; padding: 0 12px; }
-      .rep-axis > span { display: none; }
-      .award { grid-template-columns: 1fr; gap: 14px; padding: 20px; }
-      .award-pill { justify-self: start; }
-      .card { flex-basis: 88vw; }
-      .shot.kind-phone { aspect-ratio: 4 / 5; }
-      .shot .phones { inset: 6% 0; gap: 0; }
-      .phone { position: absolute; left: 50%; top: 0; z-index: 2; transform: translateX(-50%); }
-      .phone:nth-child(2) { z-index: 1; transform: translateX(-4%) scale(0.84); }
-      .phone:nth-child(3) { z-index: 1; transform: translateX(-96%) scale(0.84); }
-      .viewer-in { padding: 72px 12px 96px; }
-      .viewer img { max-height: calc(100dvh - 220px); }
-      .v-prev, .v-next { top: auto; bottom: 22px; margin-top: 0; }
-      .v-prev { left: calc(50% - 64px); }
-      .v-next { right: calc(50% - 64px); }
-      .rail { margin-right: -16px; padding-right: 16px; }
-      .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 36px; }
-      .tile figcaption { left: 8px; bottom: 8px; font-size: 12.5px; padding: 6px 10px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
-      .js [data-reveal] { opacity: 1; transform: none; }
-    }
-  </style>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="topbar">
-    <a class="brand" href="#top"><span class="mark">LS</span><span>Lee Sam<small>Recruiting leadership</small></span></a>
-    <nav aria-label="Primary">
-      <a href="#career">Career</a>
-      <a href="#results">Results</a>
-      <a href="#built">Built with AI</a>
-      <a href="#beyond">Beyond work</a>
-    </nav>
-    <div class="topbar-end">
-      <a class="cta" href="#contact">Contact</a>
-      <button type="button" class="navtoggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav">
-        <span class="navtoggle-label">Section</span><span id="navCurrent">Menu</span>
-        <svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-      </button>
+/* contact: one ink sheet */
+.final{padding:40px 32px 32px}
+.fin{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;padding:72px 64px;border-radius:32px;background:var(--ink);color:#fff}
+.fin h2{font-weight:600;font-size:clamp(64px,8vw,120px);line-height:.92;letter-spacing:-.06em}.fin h2 em{font-style:normal;color:#8eaaf7}
+.fin p{max-width:52ch;color:#b6bcc8;font-size:17px}
+.fin .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.fin a,.fin button{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.24);background:transparent;color:#fff;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer}
+.fin a.w{background:#fff;color:var(--ink);border-color:#fff}
+.foot-s{display:flex;justify-content:space-between;padding:0 32px 28px;font:500 12px var(--m);color:var(--ink3)}
+html:not(.js) .scene.first{opacity:1;visibility:visible;transform:none}
+.dev img,.mos img{cursor:zoom-in}
+.vw{padding:0;border:0;background:transparent;max-width:94vw;max-height:94vh;overflow:visible}
+.vw::backdrop{background:rgba(20,22,27,.82);backdrop-filter:blur(6px)}
+.vw img{max-width:94vw;max-height:88vh;border-radius:14px;object-fit:contain;animation:vin .35s var(--e)}
+@keyframes vin{from{opacity:0;transform:scale(.97)}}
+.vw button{position:absolute;top:-14px;right:-14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:22px;line-height:1;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+@media not all and (min-width:1080px) and (min-height:640px){
+ html{scroll-padding-top:64px}
+ .top{height:60px;padding:0 16px;grid-template-columns:auto 1fr auto;gap:10px}
+ .trk{justify-self:center}.trk a{font-size:0;gap:0;padding:11px 1px}.trk i{width:16px;margin:0 3px}
+ .cta{min-height:40px;padding:0 16px;font-size:14px}
+ .open{grid-template-columns:minmax(0,1fr);min-height:0;padding:12px 16px 8px;gap:20px}
+ .ol{padding:20px 0 0}.lede{font-size:21px}.go{margin-top:24px}
+ .glance{grid-template-columns:minmax(0,1fr);padding:14px;border-radius:24px;gap:18px}
+ .por{aspect-ratio:4/5;max-height:72svh}.gl{padding:0 4px 4px}
+ .hero-n{font-size:clamp(56px,17vw,96px)}.hero-n.yr{font-size:clamp(40px,12vw,72px)}
+ .gstats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}.gstats div,.stats div{padding:11px 12px}
+ .gstats b,.stats b{font-size:22px}.gstats b.txt{font-size:18px;margin-top:10px}.gstats span,.stats span{font-size:10.5px}
+ .recent li{grid-template-columns:96px minmax(0,1fr);padding:10px 12px}.recent li em{display:none}.recent li b{font-size:14px}
+ .sec{padding:0 16px}
+ .pin{display:flex;flex-direction:column;height:auto;padding:28px 0 8px;gap:14px}
+ .lp{display:contents}
+ .sh{order:0;padding:20px 0 0}.sh h2{font-size:34px}.sh p:not(.eb){font-size:16px}
+ .stage{order:1;height:auto}.sheet{height:min(620px,84svh);border-radius:24px}
+ .sec[data-n="1"] .sheet{height:auto}.sec[data-n="1"] .scene{position:relative;inset:auto}
+ .ctl{order:2;border-top:0;padding-top:0}.dots{display:none}.hint{display:none}
+ .vp{order:3;flex:none;margin-top:0;transition:height .45s var(--e)}
+ .track{height:auto;align-items:flex-start}.step{height:auto;overflow:visible;padding:0}
+ .scene{padding:20px 18px}.sh-top{flex-direction:column;gap:12px}
+ .stats{flex-wrap:wrap;width:100%;gap:8px}.stats div{min-width:0;flex:1 1 0}
+ .gantt{margin-top:14px}.gx{margin-left:120px}.gx span:nth-child(even){display:none}
+ .grow{grid-template-columns:24px 86px minmax(0,1fr);gap:8px}.grow .lg{width:24px;height:24px;flex-basis:24px}.grow .lg img{padding:3px}
+ .grow b{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gsel{left:-8px;right:-8px}
+ .bars{padding:16px 0 0;gap:10px}.bc b{font-size:18px}
+ .split{margin-top:0}.sb{height:56px!important}.sb .d{padding-left:12px;font-size:13px}
+ .tiles4{grid-template-columns:minmax(0,1fr);gap:6px;margin-top:14px}.tiles4 div{padding:9px 12px}.tiles4 b{font-size:20px;margin-top:3px}.tiles4 small{margin-top:2px}
+ .lc{margin-top:10px}.lc text{font-size:22px}.lc .vl{font-size:24px}.lc .cv{stroke-width:7}.lc .pt{stroke-width:5}
+ .rep{margin-top:14px}.rr{grid-template-columns:minmax(0,1fr) auto;row-gap:4px;min-height:0;padding:8px 4px}.rr b{font-size:14px}.rt{grid-column:1/-1;grid-row:2}.rv{font-size:15px}
+ .rax{grid-template-columns:minmax(0,1fr);padding:4px 4px 0}.rax>span{display:none}.foot{padding:0 4px;margin-top:12px}
+ .awm{width:104px;height:104px;border-radius:28px}.awm img{width:60px;height:60px}.awt{font-size:40px}
+ .hero-t{font-size:36px}.pc b{font-size:24px}.devs{margin-top:14px;border-radius:16px}.bw{width:min(94cqw,calc((92cqh - 34px) * 1.7))}
+ .dev.phone{gap:3%}.ph{height:auto;width:30%;padding:4px;border-radius:18px}.ps{border-radius:14px}.pp{inset:4%}
+ .scene[data-scene=beyond]{padding:12px}.mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:8px}
+ .mos figure{aspect-ratio:1}.mos figure.f{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}.mos figure:nth-child(n+6){grid-row:auto}
+ .final{padding:28px 16px 20px}.fin{grid-template-columns:minmax(0,1fr);gap:18px;padding:40px 24px;border-radius:24px}.fin h2{font-size:clamp(56px,17vw,96px)}
+ .foot-s{padding:0 16px 24px}
+}
+@media (max-width:560px){.brand>span:last-child{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;transition-duration:.001ms!important}}
+</style></head><body>
+<header class="top">
+  <a class="brand" href="#top"><span class="mk">LS</span><span>Lee Sam<small>Recruiting leadership</small></span></a>
+  <nav class="trk" aria-label="Sections"><a href="#career" data-trk="0"><u><span>1</span></u>Career</a><i><b></b></i><a href="#results" data-trk="1"><u><span>2</span></u>Results</a><i><b></b></i><a href="#built" data-trk="2"><u><span>3</span></u>Built with AI</a><i><b></b></i><a href="#beyond" data-trk="3"><u><span>4</span></u>Beyond work</a></nav>
+  <a class="cta" href="#contact">Contact</a>
+</header>
+<main id="top">
+<section class="open">
+  <div class="ol">
+    <p class="eb">London · Recruiting leadership</p>
+    <h1>Lee Sam</h1>
+    <p class="lede">The recruiting leader for the AI era.</p>
+    <p class="th">Companies are rearchitecting for the AI era. The way they find, assess, and hire will change too.</p>
+    <p class="th">Navigating that shift requires an AI-native recruiting leader — one who understands both the work and the tools required to do it differently.</p>
+    <div class="go"><a class="btn" href="#career">Start with the career <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a><small>or scroll</small></div>
+  </div>
+  <div class="glance">
+    <div class="por"><img src="assets/lee-sam-hero.jpeg" alt="Lee Sam seated by a London office window"></div>
+    <div class="gl">
+      <p class="lab">In recruiting, 2007 to 2026</p>
+      <p class="hero-n"><span data-count="20" data-now>20</span><small>years</small></p>
+      <p class="sub">across eight technology companies, most recently Cloudflare</p>
+      <div class="gstats"><div><span>EMEA hires</span><b data-count="3329" data-now>3,329</b><small>2018 to 2025</small></div><div><span>Record year</span><b data-count="599" data-now>599</b><small>FY25 hires</small></div><div><span>Based</span><b class="txt">London</b><small>UK</small></div></div>
+      <div class="recent"><p class="lab">Most recent roles</p>
+        <ol><li style="--k:0"><span class="m">Jan — Jul 2026</span><b>Executive Recruiting</b><em>Cloudflare</em></li><li style="--k:1"><span class="m">2022 — 2026</span><b>Head of Recruiting, EMEA</b><em>Cloudflare</em></li><li style="--k:2"><span class="m">2018 — 2022</span><b>Recruiter to Manager</b><em>Cloudflare</em></li></ol></div>
+      <div class="strip"><p class="lab">Career, 2007 to 2026</p>
+        <div class="st"><i class="" style="--k:0;left:0.00%;width:calc(15.23% - 3px)"></i><em class="" style="--k:0;left:7.6%">HP</em><i class="" style="--k:1;left:15.23%;width:calc(5.07% - 3px)"></i><i class="" style="--k:2;left:20.30%;width:calc(10.16% - 3px)"></i><i class="" style="--k:3;left:30.46%;width:calc(10.15% - 3px)"></i><em class="" style="--k:3;left:35.5%">Twitter</em><i class="" style="--k:4;left:40.61%;width:calc(7.11% - 3px)"></i><i class="" style="--k:5;left:50.76%;width:calc(4.82% - 3px)"></i><em class="" style="--k:5;left:53.2%">Snap</em><i class="" style="--k:6;left:55.84%;width:calc(2.54% - 3px)"></i><i class="cf" style="--k:7;left:58.38%;width:calc(40.86% - 3px)"></i><em class="cf" style="--k:7;left:78.8%">Cloudflare</em><span class="now" style="left:99.24%"></span></div>
+        <div class="ax"><span>2007</span><span>2013</span><span>2019</span><span>2026</span></div></div>
     </div>
-  </header>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Sections" hidden>
-    <a href="#career">Career</a>
-    <a href="#results">Results</a>
-    <a href="#built">Built with AI</a>
-    <a href="#beyond">Beyond work</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <main id="main" tabindex="-1">
-    <section class="hero" id="top">
-      <div class="shell hero-grid">
-        <div>
-          <h1 data-load>Lee Sam</h1>
-          <p class="lede" data-load style="--d:120ms">The recruiting leader for the AI era.</p>
-          <div class="thesis" data-load style="--d:240ms">
-            <p>Companies are rearchitecting for the AI era. The way they find, assess, and hire will change too.</p>
-            <p>Navigating that shift requires an AI-native recruiting leader — one who understands both the work and the tools required to do it differently.</p>
-          </div>
-          <div class="hero-facts" data-load style="--d:360ms">
-            <div><span>Focus</span><b>EMEA GTM and Engineering Recruiting</b></div>
-            <div><span>Based</span><b>London, UK</b></div>
-            <div><span>Most recently at</span><b>Cloudflare</b></div>
-          </div>
-        </div>
-        <div class="portrait">
-          <img src="assets/lee-sam-hero.jpeg" alt="Lee Sam seated by a London office window">
-        </div>
-      </div>
-    </section>
-
-    <div class="journey" data-journey>
-      <svg class="thread" aria-hidden="true"><path class="base"/><path class="ink"/><g class="nodes"></g><circle class="end" data-end r="7"/><circle class="end-ring" r="7"/><circle class="pen-halo" r="9"/><circle class="pen" r="4"/></svg>
-
-      <section class="sec" id="career">
-        <div class="shell lane">
-          <div class="head" data-node data-reveal><span class="num">01</span><h2>Timeline.</h2>
-            <p>Twenty years across the world's category-defining technology companies.</p></div>
-          <div class="career">
-            <aside class="odo" aria-hidden="true">
-              <div class="odo-year" data-odo>2007</div>
-              <p class="odo-co mono" data-odo-co>Hewlett Packard</p>
-              <div class="odo-bar"><i data-odo-bar></i></div>
-              <div class="odo-range mono"><span>2007</span><span>2026</span></div>
-            </aside>
-            <div class="chapters">
-          <article class="chapter" id="co-hp" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-hp"><img src="assets/logos/hp.svg" alt="" onerror="this.hidden=true"><span class="logo-fallback">HP</span></span>
-              <div><h3>Hewlett Packard</h3><p class="mono">2007 — 2010</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2007" data-co="Hewlett Packard">
-              <p class="role-when mono">2007 — 2010</p>
-              <h4>In-House Recruiter</h4>
-
-              <p class="role-meta">Hewlett Packard · In-house recruiting · 2007 — 2010</p>
-              <p class="role-sum">Recruited technical and commercial roles for the Technology Solutions Group while improving direct hiring outcomes.</p>
-              <dl class="proofs"><div><dt>98%</dt><dd>Direct recruitment in FY09</dd></div><div><dt>&lt;38</dt><dd>Days time-to-hire</dd></div><div><dt>TSG</dt><dd>Technical Solutions Group</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Recruited Technical Account Managers, Technical Pre-Sales Consultants, and Sales Account Managers for the Technology Solutions Group.</li><li>Supported hiring managers from requisition approval through close, advising on salary, benefits, working conditions, and process compliance.</li><li>Reduced agency expenditure through direct sourcing and achieved 98% direct recruitment in FY09.</li><li>Reduced time-to-hire to under 38 days in FY09 while managing the largest requisition volume in the Staffing team.</li></ul>
-                  <p class="note"><b>Early proof.</b> A strong early in-house recruiting role with measurable process improvement, direct sourcing impact, and high requisition ownership.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-ey" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-ey"><img src="assets/logos/ey.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">EY</span></span>
-              <div><h3>EY</h3><p class="mono">2010 — 2011</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2010" data-co="EY">
-              <p class="role-when mono">2010 — 2011</p>
-              <h4>Recruiter, IT Advisory</h4>
-
-              <p class="role-meta">Ernst &amp; Young · IT Advisory · 2010 — 2011</p>
-              <p class="role-sum">Managed recruitment for IT Advisory, Risk Advisory, Programme Advisory Services, and interim Transactions Advisory coverage.</p>
-              <dl class="proofs"><div><dt>FY10</dt><dd>Headcount target</dd></div><div><dt>D&amp;I</dt><dd>Racial diversity champion</dd></div><div><dt>Advisory</dt><dd>Transformation hiring</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Managed end-to-end recruitment for IT Advisory, Risk Advisory, Programme Advisory Services, and interim Transactions Advisory coverage.</li><li>Recruited Programme Managers, Enterprise Architects, SAP Consultants, and transformation specialists across major sectors.</li><li>Turned around IT Advisory recruitment, helping the group meet FY10 headcount targets and all recruitment KPIs.</li><li>Served as Champion for Racial Diversity at EY UK, improving attraction and recruitment of candidates from under-represented ethnicities.</li><li>Received six Values Awards from senior managers and partners, including a special award for direct recruitment achievements in FY10.</li></ul>
-                  <p class="note"><b>Impact.</b> Combined delivery turnaround, advisory hiring, and diversity work before moving deeper into technology recruiting.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-boa" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-boa"><img src="assets/logos/boa.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">BA</span></span>
-              <div><h3>BoA Merrill Lynch</h3><p class="mono">2011 — 2013</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2011" data-co="BoA Merrill Lynch">
-              <p class="role-when mono">2011 — 2013</p>
-              <h4>Technology Recruiter</h4>
-
-              <p class="role-meta">BoA Merrill Lynch · Technology · 2011 — 2013</p>
-              <p class="role-sum">End-to-end technology hiring across global wealth, markets, infrastructure, and risk technology groups.</p>
-              <dl class="proofs"><div><dt>Tech</dt><dd>Infrastructure and risk</dd></div><div><dt>Direct</dt><dd>Sourcing channels</dd></div><div><dt>Markets</dt><dd>Financial services</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Managed end-to-end technology hiring across GWIM, GMRT, GWBT, Technology Infrastructure, and Risk Tech.</li><li>Built talent pools for Software Engineers, Application Support Analysts, Business Analysts, and Project or Programme Managers.</li><li>Partnered with hiring managers, HR Business Partners, agencies, and business leaders on pipeline, compensation, approvals, and market updates.</li><li>Direct sourced candidates through LinkedIn, X-ray search, eFinancialCareers, Jobserve, CW Jobs, and niche boards.</li></ul>
-                  <p class="note"><b>Recruiting craft.</b> Built depth in direct sourcing, technical role calibration, hiring-manager partnership, and process management in a complex financial services environment.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-twitter" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-twitter"><img src="assets/logos/twitter.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">TW</span></span>
-              <div><h3>Twitter</h3><p class="mono">2013 — 2015</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2013" data-co="Twitter">
-              <p class="role-when mono">2013 — 2015</p>
-              <h4>Senior Recruiter</h4>
-
-              <p class="role-meta">Twitter · UK and EMEA · 2013 — 2015</p>
-              <p class="role-sum">Recruited across commercial, media, marketing, legal, finance, research, and partnership roles during Twitter regional growth.</p>
-              <dl class="proofs"><div><dt>EMEA</dt><dd>Regional coverage</dd></div><div><dt>Ads</dt><dd>Commercial hiring</dd></div><div><dt>Offer</dt><dd>Comp partnership</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Recruited across UK and EMEA roles spanning Ads Sales, Account Management, Media Partnerships, Marketing, Comms, Legal, Finance, and Research.</li><li>Managed end-to-end hiring from intake through offer acceptance, with a strong focus on candidate experience.</li><li>Used market data and internal benchmarks to construct competitive candidate offers with HR, Compensation, and senior business approval.</li><li>Promoted employee referrals, ran sourcing sessions, maintained hiring trackers, and presented recruiting updates to the UK office.</li></ul>
-                  <p class="note"><b>Signal.</b> A formative high-growth platform-company role with broad functional coverage and a strong emphasis on candidate experience.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-salesforce" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-salesforce"><img src="assets/logos/salesforce-clean.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">SF</span></span>
-              <div><h3>Salesforce</h3><p class="mono">2015 — 2016</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2015" data-co="Salesforce">
-              <p class="role-when mono">2015 — 2016</p>
-              <h4>Senior Recruiter</h4>
-
-              <p class="role-meta">Salesforce · EMEA · 2015 — 2016</p>
-              <p class="role-sum">Recruited specialist and senior roles across the Customer Success Group, Marketing Cloud, and Service Cloud in EMEA.</p>
-              <dl class="proofs"><div><dt>EMEA</dt><dd>Multi-cloud coverage</dd></div><div><dt>PS</dt><dd>Professional Services</dd></div><div><dt>1:1:1</dt><dd>Community model</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Led recruiting for the Customer Success Group (CSG), Marketing Cloud, and Service Cloud across EMEA.</li><li>Recruited specialist roles including Solution Architects, Sales Specialist Directors, and Senior Technical Project Managers.</li><li>Developed senior stakeholder relationships and delivered robust KPI reporting to senior management, maintaining high data integrity throughout.</li><li>Worked closely with Employee Success, Finance, and cross-functional teams to keep recruiting processes smooth and compliant.</li><li>Contributed to Salesforce 1:1:1 model through volunteering and local community activity.</li></ul>
-                  <p class="note"><b>Stakeholders.</b> A highly matrixed environment that sharpened senior stakeholder partnership, cross-functional process management, and SaaS talent-market fluency.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-snap" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-snap"><img src="assets/logos/snap-clean.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">SN</span></span>
-              <div><h3>Snap</h3><p class="mono">2017</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2017" data-co="Snap">
-              <p class="role-when mono">2017</p>
-              <h4>Senior Business Recruiter</h4>
-
-              <p class="role-meta">Snap Inc. · Business recruiting · 2017</p>
-              <p class="role-sum">Snap's first Business Recruiter outside the US, owning strategic EMEA hiring with additional cross-region support.</p>
-              <dl class="proofs"><div><dt>1st</dt><dd>Business recruiter outside US</dd></div><div><dt>EMEA</dt><dd>Strategic hiring</dd></div><div><dt>GTM</dt><dd>Commercial roles</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Hired as Snap's first Business Recruiter outside the US.</li><li>Owned strategic hiring across EMEA, with additional ad-hoc roles across the Middle East and US.</li><li>Managed end-to-end hiring from intake and sourcing through offers, contracts, and onboarding.</li><li>Recruited across Account Executives, Account Managers, Creative Strategists, Marketing Managers, Event Managers, Sales Operations, Business Operations, and Agency Partners.</li></ul>
-                  <p class="note"><b>Scope.</b> Built recruiting coverage for a newer international business function where structure, speed, and candidate experience all mattered.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-okta" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-okta"><img src="assets/logos/okta.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">OK</span></span>
-              <div><h3>Okta</h3><p class="mono">2018</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2018" data-co="Okta">
-              <p class="role-when mono">2018</p>
-              <h4>Senior Recruiter</h4>
-
-              <p class="role-meta">Okta · Enterprise identity · 2018</p>
-              <p class="role-sum">Enterprise identity recruiting inside a fast-growing cloud software company during a period of international scaling.</p>
-              <dl class="proofs"><div><dt>SaaS</dt><dd>Cloud software</dd></div><div><dt>EMEA</dt><dd>International scale</dd></div><div><dt>ID</dt><dd>Identity market</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Managed full-cycle recruiting across UK, Netherlands, and France, covering Engineering, Customer Success, Sales, and G&amp;A functions.</li><li>Partnered with hiring leaders across EMEA and the US to build pipeline, support expansion plans, and meet aggressive hiring timelines.</li><li>Used direct sourcing tools and approaches to engage passive candidates in competitive enterprise identity and cloud software markets.</li></ul>
-                  <p class="note"><b>Context.</b> Short but useful exposure to enterprise identity, high-growth SaaS hiring, and scaling teams in an international cloud software environment.</p>
-                </div>
-              </details>
-            </div>
-            </div>
-          </article>
-          <article class="chapter" id="co-cloudflare" data-node data-reveal>
-            <header class="ch-head">
-              <span class="logo logo-cloudflare"><img src="assets/logos/cloudflare.png" alt="" onerror="this.hidden=true"><span class="logo-fallback">CF</span></span>
-              <div><h3>Cloudflare</h3><p class="mono">2018 — 2026</p></div>
-            </header>
-            <div class="roles">
-            <div class="role" data-year="2018" data-co="Cloudflare">
-              <p class="role-when mono">2018 — 2022</p>
-              <h4>Recruiter to Manager</h4>
-
-              <p class="role-meta">Cloudflare · EMEA · Growth phase</p>
-              <p class="role-sum">Progressed from individual contributor to regional recruiting leadership while helping build the foundation for Cloudflare EMEA hiring.</p>
-              <dl class="proofs"><div><dt>IC → Lead</dt><dd>Progression path</dd></div><div><dt>GTM</dt><dd>Commercial hiring</dd></div><div><dt>Eng</dt><dd>Technical hiring</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Progressed from Recruiter to EMEA Recruiting Lead and EMEA Recruiting Manager during Cloudflare regional growth.</li><li>Hired across Sales and Engineering talent across EMEA.</li><li>Responsible for executive hiring for EMEA, partnering directly with regional leadership on senior and executive appointments as the business scaled.</li><li>Partnered with managers and leaders to identify diverse talent for active and future hiring needs.</li><li>Built the foundation for broader EMEA recruiting leadership across planning, delivery, stakeholder partnership, and team operating rhythm.</li></ul>
-                  <p class="note"><b>Foundation.</b> This period established the operating rhythm, stakeholder trust, and delivery credibility that later expanded into regional leadership.</p>
-                </div>
-              </details>
-            </div>
-            <div class="role" data-year="2022" data-co="Cloudflare">
-              <p class="role-when mono">2022 — 2026</p>
-              <h4>Head of Recruiting, EMEA</h4>
-
-              <p class="role-meta">Cloudflare · EMEA · Regional leadership</p>
-              <p class="role-sum">Led regional recruiting delivery at scale while managing team performance, workforce planning partnership, and cross-functional hiring governance.</p>
-              <dl class="proofs"><div><dt>318</dt><dd>FY 2023 hires</dd></div><div><dt>477</dt><dd>FY 2024 hires</dd></div><div><dt>599</dt><dd>FY 2025 hires</dd></div></dl>
-              <details class="more">
-                <summary><span>Responsibilities and notes</span><i aria-hidden="true"></i></summary>
-                <div class="more-body">
-                  <ul><li>Led EMEA recruiting delivery at scale: 318 hires in 2023, 477 in 2024, and 599 hires in 2025 — a record year.</li><li>Managed executive search for EMEA alongside leading the team — market mapping, candidate engagement, and senior stakeholder partnership with regional business leaders.</li><li>Partnered with business leaders and Finance on headcount forecasting and resource planning for GTM and Engineering, aligning recruiting capacity with business growth objectives.</li><li>Partnered with business leadership on hiring strategy for new country expansion across EMEA, building talent pipelines ahead of each market launch.</li><li>Partnered with the M&amp;A team on EMEA acquihire targets — facilitating candidate assessment, offer processes, and onboarding transitions.</li><li>Built and developed a high-performing recruiting team through feedback loops, career development, performance management, and succession planning.</li><li>Established employer brand partnerships to elevate visibility and connect with diverse talent pools across EMEA, embedding inclusive hiring practices across the team.</li><li>Built two automation tool prototypes for the talent acquisition org — Job Builder, which turns an 11-page manual interview-plan template into a guided Greenhouse flow, and Candidate Intelligence, which matches high-volume applicants against role requirements so strong candidates aren't missed.</li></ul>
-                  <p class="note"><b>Operating model.</b> Balanced delivery, team development, executive communication, and hiring governance through a period of significant EMEA scale.</p>
-                </div>
-              </details>
-            </div>
-            <div class="role" data-year="2026" data-co="Cloudflare">
-              <p class="role-when mono">Jan — Jul 2026</p>
-              <h4>Executive Recruiting</h4>
-
-              <p class="role-sum">Led VP+ executive search across EMEA — market mapping, candidate engagement, and senior stakeholder partnership with regional business leaders on the region's most critical leadership hires.</p>
-            </div>
-            </div>
-          </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-    </div>
-
-      <section class="sec alt" id="results">
-        <div class="shell">
-          <div class="head" data-reveal><span class="num">02</span><h2>Delivery, in numbers.</h2>
-            <p>EMEA recruiting at Cloudflare, 2018 to 2026. Volume, quality, and independence — measured.</p></div>
-
-          <div class="stat-card" data-reveal>
-            <div>
-              <p class="eyebrow"><b>2018 — 2025</b> · Cumulative EMEA</p>
-              <p class="huge" data-count="3329">3,329</p>
-              <p class="big-label">Total hires delivered across EMEA. FY25 set the region's all-time record — 599 hires, a +26% increase year-on-year.</p>
-            </div>
-            <div>
-              <div class="bars" data-bars>
-                <div class="bar" data-h="53" style="height:53%"><b>318</b></div>
-                <div class="bar" data-h="80" style="height:80%"><b>477</b></div>
-                <div class="bar peak" data-h="100" style="height:100%"><b>599</b></div>
-              </div>
-              <div class="bar-labels"><span>FY 23</span><span>FY 24</span><span>FY 25</span></div>
-              <p class="yoy">↑ +26% YoY · FY24 → FY25 · record year</p>
-            </div>
-          </div>
-
-          <div class="figures">
-            <div class="figure" data-reveal style="--i:0"><span class="stat-year">2018 – 2026</span><strong>89<span class="u">%</span></strong><p>Offer acceptance rate across all EMEA hires</p></div>
-            <div class="figure" data-reveal style="--i:1"><span class="stat-year">2018 – 2026</span><strong>2.3<span class="u">%</span></strong><p>Only 76 of 3,329 hires made through agencies</p></div>
-            <div class="figure" data-reveal style="--i:2"><span class="stat-year">FY 2025 · Team</span><strong>11</strong><p>Recruiters on the EMEA team delivering the record year of 599 hires</p></div>
-            <div class="figure" data-reveal style="--i:3"><span class="stat-year">FY 2025 · Personal</span><strong>34</strong><p>Specialist hires placed personally — alongside leading the team</p></div>
-            <div class="figure" data-reveal style="--i:4"><span class="stat-year">2018 – 2025</span><strong>11</strong><p>EMEA markets across Europe and the UAE — up from London alone in 2018</p></div>
-          </div>
-
-          <div class="stats-divider"></div>
-
-          <div class="stat-card wim" data-reveal>
-            <div>
-              <p class="eyebrow"><b>2018 — 2025</b> · Women in Management</p>
-              <p class="huge">29.4<span class="u">%</span></p>
-              <p class="wim-label">Representation of women in management roles more than doubled over seven years — from a 13% baseline in 2018 to a historical peak of 29.4% in early 2025.</p>
-              <p class="yoy">↑ +126% since 2018 · representation more than doubled</p>
-            </div>
-            <svg class="lc" viewBox="0 0 640 320" role="img" aria-label="Line chart of women in management: 13.0% in 2018, 13.0% in 2019, 15.0% in 2020, 16.0% in 2021, 16.0% in 2022, 23.5% in 2023, 29.2% in 2024 and 29.4% in 2025" data-linechart></svg>
-          </div>
-
-          <div class="rep" data-reveal>
-            <h3>Representation, 2018 vs 2025<small>How far each group moved.</small></h3>
-            <div class="rep-rows">
-              <div class="rep-row" style="--a:55;--b:80.25;--k:0"><span>All EMEA roles</span><span class="rep-track"><i class="rep-line"></i><i class="rep-dot from"></i><i class="rep-dot to"></i></span><span class="rep-vals"><small>22.0 →</small> 32.1%</span></div>
-              <div class="rep-row" style="--a:60;--b:80;--k:1"><span>IC level</span><span class="rep-track"><i class="rep-line"></i><i class="rep-dot from"></i><i class="rep-dot to"></i></span><span class="rep-vals"><small>24.0 →</small> 32.0%</span></div>
-              <div class="rep-row" style="--a:32.5;--b:73.5;--k:2"><span>Management</span><span class="rep-track"><i class="rep-line"></i><i class="rep-dot from"></i><i class="rep-dot to"></i></span><span class="rep-vals"><small>13.0 →</small> 29.4%</span></div>
-              <div class="rep-row" style="--a:0;--b:73.5;--m:66.25;--k:3"><span>Tech &amp; R&amp;D management</span><span class="rep-track"><i class="rep-line"></i><i class="rep-dot from"></i><i class="rep-dot mid"></i><i class="rep-dot to"></i></span><span class="rep-vals"><small>0 →</small> 29.4%</span></div>
-            </div>
-            <div class="rep-axis" aria-hidden="true"><span></span><div><span style="--t:0">0%</span><span style="--t:25">10%</span><span style="--t:50">20%</span><span style="--t:75">30%</span><span style="--t:100">40%</span></div><span></span></div>
-            <p class="rep-note">Female representation across all EMEA roles, up from 22.0% in 2018 · Female representation at IC level, up from 24.0% in 2018 · Tech &amp; R&amp;D management — peak reached March 2025, up from 0% in 2018–19; eased to 26.5% by mid-2025 (the open marker).</p>
-          </div>
-
-          <p class="stats-note" data-reveal><b>How:</b> formal UGI leadership targets (32% global), expanded ERG partnerships, dedicated diversity-sourcing sprints, and a talent-advisor model that challenges non-inclusive interview panels.</p>
-
-          <aside class="award" aria-label="Maple Leaf Award recognition" data-reveal>
-            <div class="award-mark" aria-hidden="true"><img src="assets/awards/maple-leaf.png" alt=""></div>
-            <div>
-              <p class="award-meta"><b>Cloudflare</b> · 2021</p>
-              <h3>Maple Leaf Award</h3>
-              <p class="award-desc">The first member of the Recruiting team to receive Cloudflare's internal recognition for outstanding contribution to the company.</p>
-            </div>
-            <span class="award-pill">First in Recruiting</span>
-          </aside>
-        </div>
-      </section>
-
-      <section class="sec" id="built">
-        <div class="shell">
-          <div class="head" data-reveal><span class="num">03</span><h2>AI-era work and personal projects.</h2>
-            <p>Practical tools I've built at Cloudflare to solve problems big and small, and personal apps I've built on the side to sharpen my agentic coding skills.</p></div>
-          <div class="rail-wrap" data-reveal>
-            <div class="rail" data-rail tabindex="0" role="region" aria-label="Projects, scroll sideways">
-            <article class="card" data-card data-cycle>
-              <button type="button" class="shot kind-web" data-view aria-label="View Candidate Intelligence screens full size"><span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span>candidate-intel.cloudflare.io</span></span><span class="browser-stage"><img class="on" src="assets/apps/candidate-intel-start.jpg" alt="Candidate Intelligence start screen" loading="lazy"><img src="assets/apps/candidate-intel-upload.jpg" alt="Candidate Intelligence upload screen" loading="lazy"><img src="assets/apps/candidate-intel-result.jpg" alt="Candidate Intelligence match result" loading="lazy"></span></span><span class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Cloudflare</b> · Internal tool</p>
-                <h3>Candidate Intelligence</h3>
-                <p>Popular roles can attract hundreds of applications at Cloudflare — many never seen by a hiring manager due to the volume. The Candidate Intelligence tool allows candidates to upload their CV and a role link; the tool then assesses their profile against the job requirements and, if there's a suitable fit, they can opt to share their details directly to the hiring team.</p>
-              </div>
-            </article>
-            <article class="card" data-card data-cycle>
-              <button type="button" class="shot kind-web" data-view aria-label="View Job Builder screens full size"><span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span>job-builder.cloudflare.io</span></span><span class="browser-stage"><img class="on" src="assets/apps/job-builder-overview.jpg" alt="Job Builder overview showing job basics and interview stages" loading="lazy"><img src="assets/apps/job-builder-submit.jpg" alt="Job Builder review and submit screen" loading="lazy"></span></span><span class="pips" aria-hidden="true"><i class="on"></i><i></i></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Cloudflare</b> · Internal tool</p>
-                <h3>Job Builder</h3>
-                <p>Replaces an 11-page manual interview plan template with a guided flow that connects to Greenhouse via the Harvest API, pre-loads templates, and submits a fully configured job in minutes instead of days. Secured behind Cloudflare Access.</p>
-              </div>
-            </article>
-            <article class="card" data-card data-cycle>
-              <button type="button" class="shot kind-web" data-view aria-label="View Relay screens full size"><span class="browser"><span class="browser-bar"><i></i><i></i><i></i><span>relay.cloudflare.io</span></span><span class="browser-stage"><img class="on" src="assets/apps/relay-import.jpg" alt="Relay import view showing roles pulled from Greenhouse" loading="lazy"><img src="assets/apps/relay-handover.jpg" alt="Relay handover document with role status and candidate details" loading="lazy"></span></span><span class="pips" aria-hidden="true"><i class="on"></i><i></i></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Cloudflare</b> · Recruiter automation</p>
-                <h3>Relay</h3>
-                <p>Automates recruiter-to-recruiter handovers. Connects to Greenhouse via the Harvest API, imports role status with one tap, and generates a clean handover document that can be exported to PDF and shared immediately.</p>
-              </div>
-            </article>
-            <article class="card" data-card data-cycle>
-              <button type="button" class="shot kind-photo" data-view aria-label="View Coding Workshop photos full size"><span class="photo-stage"><img class="on" src="assets/apps/workshop-close.jpg" alt="Lee Sam co-hosting the agentic coding workshop at Cloudflare London" loading="lazy"><img src="assets/apps/workshop-wide.jpg" alt="Attendees building projects during the agentic coding workshop" loading="lazy"></span><span class="pips" aria-hidden="true"><i class="on"></i><i></i></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Cloudflare</b> · Workshop · Feb 2026</p>
-                <h3>Coding Workshop</h3>
-                <p>Co-hosted a hands-on agentic coding workshop at Cloudflare's London office introducing non-technical employees to building with AI. Attendees used Windsurf to build their own personal and work-related projects in the session.</p>
-              </div>
-            </article>
-            <article class="card" data-card>
-              <button type="button" class="shot kind-phone" data-view aria-label="View Execue screens full size"><span class="phones"><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/execue-report.jpg" alt="Execue job match report" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/execue-generating.jpg" alt="Execue generating analysis" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/execue-home.jpg" alt="Execue home screen" loading="lazy"></span></span></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Personal</b> · Mobile app</p>
-                <h3>Execue</h3>
-                <p>A React Native mobile app that lets users upload their CV and any job posting URL, then receive tailored role-fit analysis and detailed interview prep support.</p>
-              </div>
-            </article>
-            <article class="card" data-card>
-              <button type="button" class="shot kind-phone" data-view aria-label="View Pinr screens full size"><span class="phones"><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/pinr-map.jpg" alt="Pinr map" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/pinr-profile.jpg" alt="Pinr profile" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/pinr-place.jpg" alt="Pinr destination detail" loading="lazy"></span></span></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Personal</b> · Mobile app</p>
-                <h3>Pinr</h3>
-                <p>A React Native travel app that lets users pin their favourite travel photos on a live globe, connect with friends, explore new destinations, and play games. Live on the Google Play and Apple App stores.</p>
-              </div>
-            </article>
-            <article class="card" data-card>
-              <button type="button" class="shot kind-phone" data-view aria-label="View Ryval screens full size"><span class="phones"><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/ryval-workout.jpg" alt="Ryval workout" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/ryval-home.jpg" alt="Ryval home dashboard" loading="lazy"></span></span><span class="phone"><span class="phone-screen"><img class="on" src="assets/apps/ryval-detail.jpg" alt="Ryval workout detail" loading="lazy"></span></span></span><span class="zoom" aria-hidden="true"></span></button>
-              <div class="card-body">
-                <p class="card-meta mono"><b>Personal</b> · Mobile app</p>
-                <h3>Ryval</h3>
-                <p>A React Native gym workout app that displays live heart rate during sessions when connected to a monitor. Compete against your own previous workouts or a friend's by overlaying heart rate data in real time. Android approved for Google Play; iOS in final development.</p>
-              </div>
-            </article>
-            </div>
-            <div class="rail-controls">
-              <div class="rail-progress" aria-hidden="true"><i data-rail-progress></i></div>
-              <button type="button" class="rail-btn" data-rail-prev aria-label="Previous project">←</button>
-              <button type="button" class="rail-btn" data-rail-next aria-label="Next project">→</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec alt" id="beyond">
-        <div class="shell">
-          <div class="head" data-reveal><span class="num">04</span><h2>Travel and basketball.</h2></div>
-          <div class="beyond-text" data-reveal>
-            <p>Outside work, I make time for travel and usually have an exciting trip planned.</p>
-            <p>A Milwaukee Bucks fan who has flown to Wisconsin to catch live games in person, and the proud owner of a Pomeranian called Max.</p>
-          </div>
-          <div class="tiles" data-reveal style="--i:1">
-            <figure class="tile feature">
-              <button type="button" data-photo aria-label="View the Busan photo full size"><img src="assets/outside-work/busan.jpg" alt="Lee Sam overlooking the colourful hillside houses in Busan" loading="lazy"></button>
-              <figcaption>Busan</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Bali coastline photo full size"><img src="assets/outside-work/bali.jpg" alt="Lee Sam standing above the coastline in Bali" loading="lazy"></button>
-              <figcaption>Bali coastline</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Petra photo full size"><img src="assets/outside-work/petra.jpg" alt="Lee Sam standing in front of Petra" loading="lazy"></button>
-              <figcaption>Petra</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Rio de Janeiro photo full size"><img src="assets/outside-work/rio.jpg" alt="Lee Sam sitting on the Escadaria Selaron steps in Rio" loading="lazy"></button>
-              <figcaption>Rio de Janeiro</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Machu Picchu photo full size"><img src="assets/outside-work/machu-picchu.jpg" alt="Lee Sam at Machu Picchu" loading="lazy"></button>
-              <figcaption>Machu Picchu</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Fiserv Forum photo full size"><img src="assets/outside-work/fiserv-forum.jpg" alt="Lee Sam outside Fiserv Forum in Milwaukee" loading="lazy"></button>
-              <figcaption>Fiserv Forum</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Bucks tipoff photo full size"><img src="assets/outside-work/bucks-tipoff.jpg" alt="Milwaukee Bucks tipoff at Fiserv Forum" loading="lazy"></button>
-              <figcaption>Bucks tipoff</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Courtside photo full size"><img src="assets/outside-work/giannis-courtside.jpg" alt="Giannis Antetokounmpo courtside during a Milwaukee Bucks game" loading="lazy"></button>
-              <figcaption>Courtside</figcaption>
-            </figure>
-            <figure class="tile">
-              <button type="button" data-photo aria-label="View the Broadcast booth photo full size"><img src="assets/outside-work/broadcast-booth.jpg" alt="Lee Sam wearing a headset in a basketball broadcast booth" loading="lazy"></button>
-              <figcaption>Broadcast booth</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="final" id="contact">
-        <div class="shell">
-          <h2 data-reveal>Let's <em>talk.</em></h2>
-          <p data-reveal style="--i:1">For introductions, conversations, or quiet enquiries about VP+ executive search, AI-era recruiting operations, and talent systems for companies being rebuilt around AI.</p>
-          <div class="button-row" data-reveal style="--i:2">
-            <a class="button" href="mailto:lee.sam78@gmail.com">lee.sam78@gmail.com →</a>
-            <button class="button secondary" type="button" data-copy-email>Copy email</button>
-            <a class="button secondary" href="#top">Back to top</a>
-          </div>
-          <span class="sr-only" role="status" data-copy-status></span>
-        </div>
-      </section>
-  </main>
-  <dialog class="viewer" data-viewer aria-label="Image viewer">
-    <div class="viewer-in">
-      <figure><img data-v-img alt=""><figcaption><span data-v-cap></span><span class="mono" data-v-count></span></figcaption></figure>
-      <button type="button" class="v-btn v-close" data-v-close aria-label="Close">✕</button>
-      <button type="button" class="v-btn v-prev" data-v-prev aria-label="Previous image">←</button>
-      <button type="button" class="v-btn v-next" data-v-next aria-label="Next image">→</button>
-    </div>
-  </dialog>
-
-  <script>
-    var REDUCE = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    function onVisible(el, cb, threshold) {
-      if (!('IntersectionObserver' in window)) { cb(true); return; }
-      new IntersectionObserver(function(e) { cb(e[0].isIntersecting); }, { threshold: threshold || 0 }).observe(el);
-    }
-    function once(el, cb, threshold) {
-      var done = false;
-      onVisible(el, function(v) { if (v && !done) { done = true; cb(); } }, threshold);
-    }
-
-    // ---------------------------------------------------------------------------
-    // The thread: one line through the career, drawn as you read, ending at the
-    // last role.
-    // ---------------------------------------------------------------------------
-    (function() {
-      var journey = document.querySelector('[data-journey]');
-      var svg = journey.querySelector('.thread');
-      var base = svg.querySelector('.base'), ink = svg.querySelector('.ink'), nodesG = svg.querySelector('.nodes');
-      var pen = svg.querySelector('.pen'), halo = svg.querySelector('.pen-halo');
-      var end = svg.querySelector('[data-end]'), ring = svg.querySelector('.end-ring');
-      var chapters = journey.querySelector('.chapters');
-      var odo = document.querySelector('[data-odo]'), odoCo = document.querySelector('[data-odo-co]'), odoBar = document.querySelector('[data-odo-bar]');
-      var roles = Array.prototype.slice.call(document.querySelectorAll('.role[data-year]'));
-      var geo = null, nodes = [];
-
-      function build() {
-        var j = journey.getBoundingClientRect();
-        var lane = journey.querySelector('.lane').getBoundingClientRect();
-        var narrow = window.innerWidth <= 640;
-        var x = lane.left - j.left + (narrow ? 8 : 30);
-        var anchors = Array.prototype.slice.call(journey.querySelectorAll('[data-node]'));
-        var startY = anchors[0].getBoundingClientRect().top - j.top + 8;
-        var endY = chapters.getBoundingClientRect().bottom - j.top + 8;
-        var d = 'M' + x + ' ' + startY + ' L' + x + ' ' + endY;
-        svg.setAttribute('width', j.width); svg.setAttribute('height', j.height);
-        svg.setAttribute('viewBox', '0 0 ' + j.width + ' ' + j.height);
-        base.setAttribute('d', d); ink.setAttribute('d', d);
-        var total = ink.getTotalLength();
-        ink.style.strokeDasharray = total + ' ' + total;
-        [end, ring].forEach(function(c) { c.setAttribute('cx', x); c.setAttribute('cy', endY); });
-        // nodes: the section head and one per company
-        nodesG.textContent = '';
-        nodes = anchors.map(function(a) {
-          var y = a.getBoundingClientRect().top - j.top + 8;
-          if (a.classList.contains('chapter') && a.querySelector('.ch-head')) {
-            var h = a.querySelector('.ch-head').getBoundingClientRect();
-            y = h.top - j.top + h.height / 2;
-          }
-          var c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
-          c.setAttribute('class', 'node'); c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', a.classList.contains('chapter') ? 6 : 8);
-          nodesG.appendChild(c);
-          return { el: c, y: y };
-        });
-        geo = { startY: startY, endY: endY, total: total, top: j.top + window.scrollY };
-        update();
-      }
-
-      function lengthAt(y) { return Math.max(0, Math.min(geo.total, y - geo.startY)); }
-
-      var lastYear = null;
-      function setYear(year, co, idx) {
-        if (!odo || year === lastYear) return;
-        lastYear = year;
-        var s = String(year);
-        Array.prototype.forEach.call(odo.querySelectorAll('.odo-digit > span'), function(col, i) {
-          col.style.transform = 'translateY(' + (-Number(s[i])) + 'em)';
-        });
-        odoCo.textContent = co;
-        odoBar.style.width = ((year - 2007) / (2026 - 2007) * 100) + '%';
-      }
-
-      function update() {
-        if (!geo) return;
-        var drawY = REDUCE ? 1e9 : window.scrollY + window.innerHeight * 0.62 - geo.top;
-        var len = Math.max(0, Math.min(geo.total, lengthAt(drawY)));
-        ink.style.strokeDashoffset = String(geo.total - len);
-        var p = ink.getPointAtLength(len);
-        pen.setAttribute('cx', p.x); pen.setAttribute('cy', p.y); halo.setAttribute('cx', p.x); halo.setAttribute('cy', p.y);
-        var visible = len > 0 && len < geo.total;
-        pen.style.opacity = halo.style.opacity = visible ? '1' : '0';
-        nodes.forEach(function(n) { n.el.classList.toggle('lit', drawY >= n.y); });
-        end.classList.toggle('lit', len >= geo.total - 1);
-        // the year counter follows the role the reader is on
-        var line = window.innerHeight * 0.45, cur = roles[0];
-        roles.forEach(function(r) { if (r.getBoundingClientRect().top < line) cur = r; });
-        if (cur) setYear(Number(cur.dataset.year), cur.dataset.co);
-      }
-
-      // odometer digits
-      if (odo) {
-        var digits = '2007'.split('');
-        odo.textContent = '';
-        digits.forEach(function(dg) {
-          var box = document.createElement('span'); box.className = 'odo-digit';
-          var col = document.createElement('span');
-          for (var n = 0; n <= 9; n++) { var s = document.createElement('span'); s.textContent = n; col.appendChild(s); }
-          col.style.transform = 'translateY(' + (-Number(dg)) + 'em)';
-          box.appendChild(col); odo.appendChild(box);
-        });
-        lastYear = 2007;
-        odoBar.style.width = '0%';
-      }
-
-      var queued = false;
-      function schedule() { if (queued) return; queued = true; requestAnimationFrame(function() { queued = false; update(); }); }
-      window.addEventListener('scroll', schedule, { passive: true });
-      var rebuildTimer = null;
-      function rebuild() { clearTimeout(rebuildTimer); rebuildTimer = setTimeout(build, 60); }
-      if ('ResizeObserver' in window) new ResizeObserver(rebuild).observe(journey);
-      window.addEventListener('resize', rebuild, { passive: true });
-      if (document.fonts && document.fonts.ready) document.fonts.ready.then(build);
-      window.addEventListener('load', build);
-      build();
-    })();
-
-    // Reveals
-    (function() {
-      var els = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
-      if (REDUCE || !('IntersectionObserver' in window)) { els.forEach(function(e) { e.classList.add('in'); }); return; }
-      var io = new IntersectionObserver(function(entries) {
-        entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-      els.forEach(function(e) { io.observe(e); });
-    })();
-
-    // Top bar edge + section navigation
-    (function() {
-      var SECTIONS = ['career', 'results', 'built', 'beyond', 'contact'];
-      var links = Array.prototype.slice.call(document.querySelectorAll('.topbar nav a, .mobile-nav a'));
-      var current = document.getElementById('navCurrent');
-      var toggle = document.getElementById('navToggle');
-      var panel = document.getElementById('mobileNav');
-      var nodes = SECTIONS.map(function(id) { return document.getElementById(id); });
-      var active = null;
-      function setActive(id) {
-        if (id === active) return; active = id;
-        links.forEach(function(a) {
-          var on = a.getAttribute('href') === '#' + id;
-          a.classList.toggle('on', on);
-          if (on) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
-        });
-        var link = links.find(function(a) { return a.getAttribute('href') === '#' + id; });
-        current.textContent = link ? link.textContent.trim() : 'Menu';
-      }
-      function pick() {
-        var best = '';
-        nodes.forEach(function(n) { if (n.getBoundingClientRect().top <= 100) best = n.id; });
-        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) best = 'contact';
-        return best;
-      }
-      var queued = false;
-      function update() {
-        if (queued) return; queued = true;
-        requestAnimationFrame(function() { queued = false; setActive(pick()); });
-      }
-      window.addEventListener('scroll', update, { passive: true });
-      update();
-      function open(on) { panel.hidden = !on; toggle.setAttribute('aria-expanded', String(on)); }
-      toggle.addEventListener('click', function() { open(panel.hidden); });
-      panel.addEventListener('click', function(e) { if (e.target.tagName === 'A') open(false); });
-      document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && !panel.hidden) { open(false); toggle.focus(); } });
-      document.addEventListener('click', function(e) { if (!panel.hidden && !panel.contains(e.target) && !toggle.contains(e.target)) open(false); });
-    })();
-
-    // Results: count-up, bars, line chart
-    (function() {
-      var num = document.querySelector('[data-count]');
-      if (num && !REDUCE) {
-        var target = Number(num.dataset.count);
-        once(num, function() {
-          var t0 = null;
-          function tick(now) {
-            if (!t0) t0 = now;
-            var k = Math.min(1, (now - t0) / 1800), e = k >= 1 ? 1 : 1 - Math.pow(2, -10 * k);
-            num.textContent = Math.round(e * target).toLocaleString('en-GB');
-            if (k < 1) requestAnimationFrame(tick);
-          }
-          requestAnimationFrame(tick);
-        }, 0.4);
-      }
-      var bars = document.querySelector('[data-bars]');
-      if (bars && !REDUCE) {
-        var list = Array.prototype.slice.call(bars.querySelectorAll('.bar'));
-        list.forEach(function(b) { b.style.transition = 'none'; b.style.height = '0'; });
-        once(bars, function() {
-          list.forEach(function(b, i) { setTimeout(function() { b.style.transition = 'height 1000ms cubic-bezier(0.16, 1, 0.3, 1)'; b.style.height = b.dataset.h + '%'; }, 200 + i * 140); });
-        }, 0.4);
-      }
-
-      // Women in management, 2018–2025, drawn as a line
-      var lc = document.querySelector('[data-linechart]');
-      if (lc) {
-        var NS = 'http://www.w3.org/2000/svg';
-        var data = [['18', 13.0], ['19', 13.0], ['20', 15.0], ['21', 16.0], ['22', 16.0], ['23', 23.5], ['24', 29.2], ['25', 29.4]];
-        var W = 640, H = 320, L = 44, R = 20, T = 34, B = 40, max = 35;
-        var X = function(i) { return L + i * (W - L - R) / (data.length - 1); };
-        var Y = function(v) { return T + (1 - v / max) * (H - T - B); };
-        function el(tag, attrs, parent) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; }
-        var grid = el('g', { class: 'grid' }, lc);
-        [0, 10, 20, 30].forEach(function(v) {
-          el('line', { x1: L, x2: W - R, y1: Y(v), y2: Y(v) }, grid);
-          el('text', { x: 0, y: Y(v) + 4 }, grid).textContent = v + '%';
-        });
-        var xl = el('g', { class: 'xl' }, lc);
-        data.forEach(function(d, i) { var t = el('text', { x: X(i), y: H - 12, 'text-anchor': 'middle' }, xl); t.textContent = "'" + d[0]; });
-        var pts = data.map(function(d, i) { return [X(i), Y(d[1])]; });
-        var line = 'M' + pts.map(function(p) { return p[0].toFixed(1) + ' ' + p[1].toFixed(1); }).join(' L');
-        el('path', { class: 'area', d: line + ' L' + X(data.length - 1) + ' ' + Y(0) + ' L' + X(0) + ' ' + Y(0) + ' Z' }, lc);
-        var curve = el('path', { class: 'curve', d: line, pathLength: '1' }, lc);
-        var dots = data.map(function(d, i) {
-          var g = el('g', {}, lc);
-          el('circle', { class: 'pt' + (i === data.length - 1 ? ' last' : ''), cx: pts[i][0], cy: pts[i][1], r: i === data.length - 1 ? 7 : 5 }, g);
-          var t = el('text', { class: 'val', x: pts[i][0], y: pts[i][1] - 14, 'text-anchor': i === data.length - 1 ? 'end' : 'middle' }, g);
-          t.textContent = d[1].toFixed(1) + '%';
-          return g;
-        });
-        if (!REDUCE) {
-          curve.style.strokeDasharray = '1'; curve.style.strokeDashoffset = '1';
-          dots.forEach(function(g) { g.style.opacity = '0'; });
-          once(lc, function() {
-            curve.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 1800, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' });
-            dots.forEach(function(g, i) { g.animate([{ opacity: 0, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 500, delay: 200 + i * 170, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }); });
-          }, 0.4);
-        }
-      }
-    })();
-
-    // Built with AI: the rail
-    (function() {
-      var rail = document.querySelector('[data-rail]');
-      if (!rail) return;
-      var bar = document.querySelector('[data-rail-progress]');
-      var prev = document.querySelector('[data-rail-prev]'), next = document.querySelector('[data-rail-next]');
-      function step() { var c = rail.querySelector('.card'); return c ? c.getBoundingClientRect().width + 24 : 400; }
-      function sync() {
-        var max = rail.scrollWidth - rail.clientWidth;
-        var k = max > 0 ? rail.scrollLeft / max : 0;
-        var vis = rail.clientWidth / rail.scrollWidth;
-        bar.style.width = (vis * 100) + '%';
-        bar.style.left = (k * (1 - vis) * 100) + '%';
-        prev.disabled = rail.scrollLeft < 4; next.disabled = rail.scrollLeft > max - 4;
-      }
-      prev.addEventListener('click', function() { rail.scrollBy({ left: -step(), behavior: REDUCE ? 'auto' : 'smooth' }); });
-      next.addEventListener('click', function() { rail.scrollBy({ left: step(), behavior: REDUCE ? 'auto' : 'smooth' }); });
-      rail.addEventListener('scroll', sync, { passive: true });
-      window.addEventListener('resize', sync, { passive: true });
-      rail.addEventListener('keydown', function(e) {
-        if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
-        if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
-      });
-      // drag to scroll with a mouse
-      var down = false, sx = 0, sl = 0, moved = 0;
-      rail.addEventListener('pointerdown', function(e) { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = rail.scrollLeft; });
-      window.addEventListener('pointermove', function(e) { if (!down) return; var dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); if (moved > 6) rail.classList.add('dragging'); rail.scrollLeft = sl - dx; });
-      window.addEventListener('pointerup', function() {
-        if (!down) return; down = false;
-        if (rail.classList.contains('dragging')) {
-          rail.classList.remove('dragging');
-          rail.dataset.dragEnd = String(Date.now());
-          var s = step(); rail.scrollTo({ left: Math.round(rail.scrollLeft / s) * s, behavior: REDUCE ? 'auto' : 'smooth' });
-        }
-      });
-      sync();
-
-      // web and photo cards cycle their screens while hovered
-      Array.prototype.forEach.call(document.querySelectorAll('[data-card][data-cycle]'), function(card) {
-        var imgs = Array.prototype.slice.call(card.querySelectorAll('.shot img'));
-        var pips = Array.prototype.slice.call(card.querySelectorAll('.pips i'));
-        var i = 0, timer = null;
-        function set(n) { i = n; imgs.forEach(function(im, k) { im.classList.toggle('on', k === n); }); pips.forEach(function(p, k) { p.classList.toggle('on', k === n); }); }
-        function start() { if (REDUCE || timer) return; timer = setInterval(function() { set((i + 1) % imgs.length); }, 1800); }
-        function stop() { clearInterval(timer); timer = null; }
-        card.addEventListener('mouseenter', function() { set((i + 1) % imgs.length); start(); });
-        card.addEventListener('mouseleave', stop);
-      });
-    })();
-
-    // Viewer: any project screen or photo at full size
-    (function() {
-      var dlg = document.querySelector('[data-viewer]');
-      if (!dlg || typeof dlg.showModal !== 'function') return;
-      var img = dlg.querySelector('[data-v-img]'), cap = dlg.querySelector('[data-v-cap]'), count = dlg.querySelector('[data-v-count]');
-      var prev = dlg.querySelector('[data-v-prev]'), next = dlg.querySelector('[data-v-next]'), close = dlg.querySelector('[data-v-close]');
-      var rail = document.querySelector('[data-rail]');
-      var items = [], idx = 0, opener = null;
-      function show() {
-        var it = items[idx];
-        img.src = it.src; img.alt = it.alt; cap.textContent = it.cap;
-        count.textContent = items.length > 1 ? (idx + 1) + ' / ' + items.length : '';
-        prev.hidden = next.hidden = items.length < 2;
-        if (!REDUCE && img.animate) img.animate([{ opacity: 0, transform: 'scale(0.985)' }, { opacity: 1, transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.16, 1, 0.3, 1)' });
-      }
-      function open(list, start, from) {
-        items = list; idx = start; opener = from;
-        show();
-        dlg.showModal();
-        document.documentElement.style.overflow = 'hidden';
-      }
-      function step(d) { idx = (idx + d + items.length) % items.length; show(); }
-      dlg.addEventListener('close', function() { document.documentElement.style.overflow = ''; if (opener) opener.focus({ preventScroll: true }); });
-      prev.addEventListener('click', function() { step(-1); });
-      next.addEventListener('click', function() { step(1); });
-      close.addEventListener('click', function() { dlg.close(); });
-      dlg.addEventListener('click', function(e) { if (e.target === dlg || e.target.classList.contains('viewer-in')) dlg.close(); });
-      dlg.addEventListener('keydown', function(e) {
-        if (items.length < 2) return;
-        if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
-        if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
-      });
-      Array.prototype.forEach.call(document.querySelectorAll('[data-card]'), function(card) {
-        var b = card.querySelector('[data-view]');
-        var imgs = Array.prototype.slice.call(card.querySelectorAll('.shot img'));
-        b.addEventListener('click', function() {
-          if (rail && Date.now() - Number(rail.dataset.dragEnd || 0) < 300) return; // the end of a drag, not a click
-          var start = card.hasAttribute('data-cycle') ? Math.max(0, imgs.findIndex(function(im) { return im.classList.contains('on'); })) : 0;
-          open(imgs.map(function(im) { return { src: im.currentSrc || im.src, alt: im.alt, cap: im.alt }; }), start, b);
-        });
-      });
-      var photos = Array.prototype.slice.call(document.querySelectorAll('[data-photo]'));
-      var list = photos.map(function(x) {
-        var im = x.querySelector('img');
-        return { src: im.getAttribute('src'), alt: im.alt, cap: x.parentNode.querySelector('figcaption').textContent };
-      });
-      photos.forEach(function(b, i) { b.addEventListener('click', function() { open(list, i, b); }); });
-    })();
-
-    // Contact: copy the email address
-    (function() {
-      var btn = document.querySelector('[data-copy-email]');
-      var status = document.querySelector('[data-copy-status]');
-      if (!btn) return;
-      var original = btn.textContent, reset = null;
-      function fallbackCopy(text) {
-        var t = document.createElement('textarea');
-        t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
-        document.body.appendChild(t); t.select();
-        var ok = false; try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
-        t.remove(); return ok;
-      }
-      function done(ok, address) {
-        btn.textContent = ok ? 'Copied' : 'Copy failed';
-        status.textContent = ok ? 'Email address copied' : 'Could not copy. The address is ' + address;
-        clearTimeout(reset); reset = setTimeout(function() { btn.textContent = original; }, 2000);
-      }
-      btn.addEventListener('click', function() {
-        var link = document.querySelector('#contact a[href^="mailto:"]');
-        if (!link) return;
-        var address = link.getAttribute('href').replace('mailto:', '');
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(address).then(function() { done(true, address); }, function() { done(fallbackCopy(address), address); });
-        } else { done(fallbackCopy(address), address); }
-      });
-    })();
-  </script>
-</body>
-</html>
+  </div>
+</section>
+<section class="sec" id="career" data-sec="0" data-n="10" style="--n:10"><div class="pin">
+  <div class="lp">
+    <header class="sh"><p class="eb">01 · Career</p><h2>Twenty years, newest first.</h2><p>Eight companies, from in-house recruiter to Head of Recruiting for EMEA and executive search.</p></header>
+    <div class="vp"><div class="track"><article class="step" data-step="0">
+    <header class="co"><span class="lg"><img src="assets/logos/cloudflare.png" alt="" onerror="this.hidden=true"></span><div><h3>Cloudflare</h3><p class="m">2018 — 2026 · 3 roles</p></div><span class="pill">Most recent</span></header>
+    <p class="m when">Jan — Jul 2026</p>
+    <h4>Executive Recruiting</h4>
+    
+    <p class="sum">Led VP+ executive search across EMEA — market mapping, candidate engagement, and senior stakeholder partnership with regional business leaders on the region's most critical leadership hires.</p>
+    
+  </article><article class="step cont" data-step="1">
+    <header class="co"><span class="lg"><img src="assets/logos/cloudflare.png" alt="" onerror="this.hidden=true"></span><div><h3>Cloudflare</h3><p class="m">2018 — 2026 · 3 roles</p></div></header>
+    <p class="m when">2022 — 2026</p>
+    <h4>Head of Recruiting, EMEA</h4>
+    <p class="meta">Cloudflare · EMEA · Regional leadership</p>
+    <p class="sum">Led regional recruiting delivery at scale while managing team performance, workforce planning partnership, and cross-functional hiring governance.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Led EMEA recruiting delivery at scale: 318 hires in 2023, 477 in 2024, and 599 hires in 2025 — a record year.</li><li>Managed executive search for EMEA alongside leading the team — market mapping, candidate engagement, and senior stakeholder partnership with regional business leaders.</li><li>Partnered with business leaders and Finance on headcount forecasting and resource planning for GTM and Engineering, aligning recruiting capacity with business growth objectives.</li><li>Partnered with business leadership on hiring strategy for new country expansion across EMEA, building talent pipelines ahead of each market launch.</li><li>Partnered with the M&amp;A team on EMEA acquihire targets — facilitating candidate assessment, offer processes, and onboarding transitions.</li><li>Built and developed a high-performing recruiting team through feedback loops, career development, performance management, and succession planning.</li><li>Established employer brand partnerships to elevate visibility and connect with diverse talent pools across EMEA, embedding inclusive hiring practices across the team.</li><li>Built two automation tool prototypes for the talent acquisition org — Job Builder, which turns an 11-page manual interview-plan template into a guided Greenhouse flow, and Candidate Intelligence, which matches high-volume applicants against role requirements so strong candidates aren't missed.</li></ul><p class="note"><b>Operating model.</b> Balanced delivery, team development, executive communication, and hiring governance through a period of significant EMEA scale.</p></details>
+  </article><article class="step cont" data-step="2">
+    <header class="co"><span class="lg"><img src="assets/logos/cloudflare.png" alt="" onerror="this.hidden=true"></span><div><h3>Cloudflare</h3><p class="m">2018 — 2026 · 3 roles</p></div></header>
+    <p class="m when">2018 — 2022</p>
+    <h4>Recruiter to Manager</h4>
+    <p class="meta">Cloudflare · EMEA · Growth phase</p>
+    <p class="sum">Progressed from individual contributor to regional recruiting leadership while helping build the foundation for Cloudflare EMEA hiring.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Progressed from Recruiter to EMEA Recruiting Lead and EMEA Recruiting Manager during Cloudflare regional growth.</li><li>Hired across Sales and Engineering talent across EMEA.</li><li>Responsible for executive hiring for EMEA, partnering directly with regional leadership on senior and executive appointments as the business scaled.</li><li>Partnered with managers and leaders to identify diverse talent for active and future hiring needs.</li><li>Built the foundation for broader EMEA recruiting leadership across planning, delivery, stakeholder partnership, and team operating rhythm.</li></ul><p class="note"><b>Foundation.</b> This period established the operating rhythm, stakeholder trust, and delivery credibility that later expanded into regional leadership.</p></details>
+  </article><article class="step" data-step="3">
+    <header class="co"><span class="lg"><img src="assets/logos/okta.png" alt="" onerror="this.hidden=true"></span><div><h3>Okta</h3><p class="m">2018</p></div></header>
+    <p class="m when">2018</p>
+    <h4>Senior Recruiter</h4>
+    <p class="meta">Okta · Enterprise identity · 2018</p>
+    <p class="sum">Enterprise identity recruiting inside a fast-growing cloud software company during a period of international scaling.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Managed full-cycle recruiting across UK, Netherlands, and France, covering Engineering, Customer Success, Sales, and G&amp;A functions.</li><li>Partnered with hiring leaders across EMEA and the US to build pipeline, support expansion plans, and meet aggressive hiring timelines.</li><li>Used direct sourcing tools and approaches to engage passive candidates in competitive enterprise identity and cloud software markets.</li></ul><p class="note"><b>Context.</b> Short but useful exposure to enterprise identity, high-growth SaaS hiring, and scaling teams in an international cloud software environment.</p></details>
+  </article><article class="step" data-step="4">
+    <header class="co"><span class="lg"><img src="assets/logos/snap-clean.png" alt="" onerror="this.hidden=true"></span><div><h3>Snap</h3><p class="m">2017</p></div></header>
+    <p class="m when">2017</p>
+    <h4>Senior Business Recruiter</h4>
+    <p class="meta">Snap Inc. · Business recruiting · 2017</p>
+    <p class="sum">Snap's first Business Recruiter outside the US, owning strategic EMEA hiring with additional cross-region support.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Hired as Snap's first Business Recruiter outside the US.</li><li>Owned strategic hiring across EMEA, with additional ad-hoc roles across the Middle East and US.</li><li>Managed end-to-end hiring from intake and sourcing through offers, contracts, and onboarding.</li><li>Recruited across Account Executives, Account Managers, Creative Strategists, Marketing Managers, Event Managers, Sales Operations, Business Operations, and Agency Partners.</li></ul><p class="note"><b>Scope.</b> Built recruiting coverage for a newer international business function where structure, speed, and candidate experience all mattered.</p></details>
+  </article><article class="step" data-step="5">
+    <header class="co"><span class="lg"><img src="assets/logos/salesforce-clean.png" alt="" onerror="this.hidden=true"></span><div><h3>Salesforce</h3><p class="m">2015 — 2016</p></div></header>
+    <p class="m when">2015 — 2016</p>
+    <h4>Senior Recruiter</h4>
+    <p class="meta">Salesforce · EMEA · 2015 — 2016</p>
+    <p class="sum">Recruited specialist and senior roles across the Customer Success Group, Marketing Cloud, and Service Cloud in EMEA.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Led recruiting for the Customer Success Group (CSG), Marketing Cloud, and Service Cloud across EMEA.</li><li>Recruited specialist roles including Solution Architects, Sales Specialist Directors, and Senior Technical Project Managers.</li><li>Developed senior stakeholder relationships and delivered robust KPI reporting to senior management, maintaining high data integrity throughout.</li><li>Worked closely with Employee Success, Finance, and cross-functional teams to keep recruiting processes smooth and compliant.</li><li>Contributed to Salesforce 1:1:1 model through volunteering and local community activity.</li></ul><p class="note"><b>Stakeholders.</b> A highly matrixed environment that sharpened senior stakeholder partnership, cross-functional process management, and SaaS talent-market fluency.</p></details>
+  </article><article class="step" data-step="6">
+    <header class="co"><span class="lg"><img src="assets/logos/twitter.png" alt="" onerror="this.hidden=true"></span><div><h3>Twitter</h3><p class="m">2013 — 2015</p></div></header>
+    <p class="m when">2013 — 2015</p>
+    <h4>Senior Recruiter</h4>
+    <p class="meta">Twitter · UK and EMEA · 2013 — 2015</p>
+    <p class="sum">Recruited across commercial, media, marketing, legal, finance, research, and partnership roles during Twitter regional growth.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Recruited across UK and EMEA roles spanning Ads Sales, Account Management, Media Partnerships, Marketing, Comms, Legal, Finance, and Research.</li><li>Managed end-to-end hiring from intake through offer acceptance, with a strong focus on candidate experience.</li><li>Used market data and internal benchmarks to construct competitive candidate offers with HR, Compensation, and senior business approval.</li><li>Promoted employee referrals, ran sourcing sessions, maintained hiring trackers, and presented recruiting updates to the UK office.</li></ul><p class="note"><b>Signal.</b> A formative high-growth platform-company role with broad functional coverage and a strong emphasis on candidate experience.</p></details>
+  </article><article class="step" data-step="7">
+    <header class="co"><span class="lg"><img src="assets/logos/boa.png" alt="" onerror="this.hidden=true"></span><div><h3>BoA Merrill Lynch</h3><p class="m">2011 — 2013</p></div></header>
+    <p class="m when">2011 — 2013</p>
+    <h4>Technology Recruiter</h4>
+    <p class="meta">BoA Merrill Lynch · Technology · 2011 — 2013</p>
+    <p class="sum">End-to-end technology hiring across global wealth, markets, infrastructure, and risk technology groups.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Managed end-to-end technology hiring across GWIM, GMRT, GWBT, Technology Infrastructure, and Risk Tech.</li><li>Built talent pools for Software Engineers, Application Support Analysts, Business Analysts, and Project or Programme Managers.</li><li>Partnered with hiring managers, HR Business Partners, agencies, and business leaders on pipeline, compensation, approvals, and market updates.</li><li>Direct sourced candidates through LinkedIn, X-ray search, eFinancialCareers, Jobserve, CW Jobs, and niche boards.</li></ul><p class="note"><b>Recruiting craft.</b> Built depth in direct sourcing, technical role calibration, hiring-manager partnership, and process management in a complex financial services environment.</p></details>
+  </article><article class="step" data-step="8">
+    <header class="co"><span class="lg"><img src="assets/logos/ey.png" alt="" onerror="this.hidden=true"></span><div><h3>EY</h3><p class="m">2010 — 2011</p></div></header>
+    <p class="m when">2010 — 2011</p>
+    <h4>Recruiter, IT Advisory</h4>
+    <p class="meta">Ernst &amp; Young · IT Advisory · 2010 — 2011</p>
+    <p class="sum">Managed recruitment for IT Advisory, Risk Advisory, Programme Advisory Services, and interim Transactions Advisory coverage.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Managed end-to-end recruitment for IT Advisory, Risk Advisory, Programme Advisory Services, and interim Transactions Advisory coverage.</li><li>Recruited Programme Managers, Enterprise Architects, SAP Consultants, and transformation specialists across major sectors.</li><li>Turned around IT Advisory recruitment, helping the group meet FY10 headcount targets and all recruitment KPIs.</li><li>Served as Champion for Racial Diversity at EY UK, improving attraction and recruitment of candidates from under-represented ethnicities.</li><li>Received six Values Awards from senior managers and partners, including a special award for direct recruitment achievements in FY10.</li></ul><p class="note"><b>Impact.</b> Combined delivery turnaround, advisory hiring, and diversity work before moving deeper into technology recruiting.</p></details>
+  </article><article class="step" data-step="9">
+    <header class="co"><span class="lg"><img src="assets/logos/hp.svg" alt="" onerror="this.hidden=true"></span><div><h3>Hewlett Packard</h3><p class="m">2007 — 2010</p></div></header>
+    <p class="m when">2007 — 2010</p>
+    <h4>In-House Recruiter</h4>
+    <p class="meta">Hewlett Packard · In-house recruiting · 2007 — 2010</p>
+    <p class="sum">Recruited technical and commercial roles for the Technology Solutions Group while improving direct hiring outcomes.</p>
+    <details><summary><span>What the role involved</span><i></i></summary><ul><li>Recruited Technical Account Managers, Technical Pre-Sales Consultants, and Sales Account Managers for the Technology Solutions Group.</li><li>Supported hiring managers from requisition approval through close, advising on salary, benefits, working conditions, and process compliance.</li><li>Reduced agency expenditure through direct sourcing and achieved 98% direct recruitment in FY09.</li><li>Reduced time-to-hire to under 38 days in FY09 while managing the largest requisition volume in the Staffing team.</li></ul><p class="note"><b>Early proof.</b> A strong early in-house recruiting role with measurable process improvement, direct sourcing impact, and high requisition ownership.</p></details>
+  </article></div></div>
+    <div class="ctl"><button type="button" class="arw" data-dir="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" class="arw" data-dir="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 3 5 5-5 5"/></svg></button>
+      <span class="ctr"><b>1</b> of 10</span><span class="dots"><button type="button" data-i="0" aria-label="1 of 10"></button><button type="button" data-i="1" aria-label="2 of 10"></button><button type="button" data-i="2" aria-label="3 of 10"></button><button type="button" data-i="3" aria-label="4 of 10"></button><button type="button" data-i="4" aria-label="5 of 10"></button><button type="button" data-i="5" aria-label="6 of 10"></button><button type="button" data-i="6" aria-label="7 of 10"></button><button type="button" data-i="7" aria-label="8 of 10"></button><button type="button" data-i="8" aria-label="9 of 10"></button><button type="button" data-i="9" aria-label="10 of 10"></button></span>
+      <span class="hint">← → or swipe</span></div>
+  </div>
+  <div class="stage"><div class="sheet">
+  <div class="scene first" data-scene="career">
+    <div class="sh-top"><div><p class="lab" data-c-lab>Cloudflare · Executive Recruiting</p><p class="hero-n yr" data-c-hero>2026</p><p class="sub" data-c-sub></p></div><div class="stats" data-c-stats></div></div>
+    <div class="gantt" style="--rows:8">
+  <div class="gx"><span style="left:0.00%">2007</span><span style="left:15.23%">2010</span><span style="left:30.46%">2013</span><span style="left:45.69%">2016</span><span style="left:60.91%">2019</span><span style="left:76.14%">2022</span><span style="left:96.45%">2026</span></div>
+  <i class="gsel"></i>
+  <div class="grow" data-ci="0" style="--k:0"><span class="lg"><img src="assets/logos/cloudflare.png" alt="" onerror="this.hidden=true"></span><b>Cloudflare</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:96.70%;width:2.54%"></i><i class="gbar" data-ri="1" style="left:76.14%;width:20.56%"></i><i class="gbar" data-ri="2" style="left:58.38%;width:17.76%"></i></span></div><div class="grow" data-ci="1" style="--k:1"><span class="lg"><img src="assets/logos/okta.png" alt="" onerror="this.hidden=true"></span><b>Okta</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:55.84%;width:2.54%"></i></span></div><div class="grow" data-ci="2" style="--k:2"><span class="lg"><img src="assets/logos/snap-clean.png" alt="" onerror="this.hidden=true"></span><b>Snap</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:50.76%;width:4.82%"></i></span></div><div class="grow" data-ci="3" style="--k:3"><span class="lg"><img src="assets/logos/salesforce-clean.png" alt="" onerror="this.hidden=true"></span><b>Salesforce</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:40.61%;width:7.11%"></i></span></div><div class="grow" data-ci="4" style="--k:4"><span class="lg"><img src="assets/logos/twitter.png" alt="" onerror="this.hidden=true"></span><b>Twitter</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:30.46%;width:10.15%"></i></span></div><div class="grow" data-ci="5" style="--k:5"><span class="lg"><img src="assets/logos/boa.png" alt="" onerror="this.hidden=true"></span><b>BoA Merrill Lynch</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:20.30%;width:10.16%"></i></span></div><div class="grow" data-ci="6" style="--k:6"><span class="lg"><img src="assets/logos/ey.png" alt="" onerror="this.hidden=true"></span><b>EY</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:15.23%;width:5.07%"></i></span></div><div class="grow" data-ci="7" style="--k:7"><span class="lg"><img src="assets/logos/hp.svg" alt="" onerror="this.hidden=true"></span><b>Hewlett Packard</b><span class="gtrack"><i class="gbar" data-ri="0" style="left:0.00%;width:15.23%"></i></span></div>
+</div>
+  </div>
+</div></div>
+</div></section><section class="sec" id="results" data-sec="1" data-n="5" style="--n:5"><div class="pin">
+  <div class="lp">
+    <header class="sh"><p class="eb">02 · Results</p><h2>Delivery, in numbers.</h2><p>EMEA recruiting at Cloudflare, 2018 to 2026.</p></header>
+    <div class="vp"><div class="track"><article class="step" data-step="10"><p class="m when">Volume</p><h4>EMEA hires, 2018 to 2025</h4><p class="sum">Every hire across Cloudflare EMEA while I led and then ran the team. FY25 was the region’s record year: 599 hires, up 26% on FY24.</p></article><article class="step" data-step="11"><p class="m when">Quality</p><h4>How the hires were made</h4><p class="sum">Nine in ten offers accepted, and almost every hire made directly rather than through agencies. In FY25 the team was 11 recruiters, and I placed 34 specialist hires myself alongside leading it.</p></article><article class="step" data-step="12"><p class="m when">Representation</p><h4>Women in management</h4><p class="sum">Representation of women in management roles more than doubled in seven years, from 13% in 2018 to 29.4% in early 2025.</p></article><article class="step" data-step="13"><p class="m when">Representation</p><h4>How far each group moved</h4><p class="sum">How: formal leadership targets (32% globally), expanded employee resource group partnerships, dedicated diversity-sourcing sprints, and a talent-advisor model that challenges non-inclusive interview panels.</p></article><article class="step" data-step="14"><p class="m when">Recognition</p><h4>Maple Leaf Award, 2021</h4><p class="sum">The first member of the Recruiting team to receive Cloudflare’s internal recognition for outstanding contribution to the company.</p></article></div></div>
+    <div class="ctl"><button type="button" class="arw" data-dir="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" class="arw" data-dir="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 3 5 5-5 5"/></svg></button>
+      <span class="ctr"><b>1</b> of 5</span><span class="dots"><button type="button" data-i="0" aria-label="1 of 5"></button><button type="button" data-i="1" aria-label="2 of 5"></button><button type="button" data-i="2" aria-label="3 of 5"></button><button type="button" data-i="3" aria-label="4 of 5"></button><button type="button" data-i="4" aria-label="5 of 5"></button></span>
+      <span class="hint">← → or swipe</span></div>
+  </div>
+  <div class="stage"><div class="sheet">
+  <div class="scene first" data-scene="hires">
+    <div class="sh-top"><div><p class="lab">Hires across Cloudflare EMEA, 2018 to 2025</p><p class="hero-n" data-count="3329">3,329</p><p class="sub">hires, with a record 599 in FY25</p></div>
+      <div class="stats"><div><span>FY25 on FY24</span><b>+26%</b><small>599 vs 477</small></div><div><span>Recruiters, FY25</span><b>11</b><small>on the EMEA team</small></div></div></div>
+    <div class="bars"><div class="bc" style="--h:53.1;--k:0"><b>318</b><i></i><span>FY 23</span></div><div class="bc" style="--h:79.6;--k:1"><b>477</b><i></i><span>FY 24</span></div><div class="bc pk" style="--h:100.0;--k:2"><b>599</b><i></i><span>FY 25</span></div></div>
+  </div>
+  <div class="scene" data-scene="quality">
+    <div class="sh-top"><div><p class="lab">Offers accepted, all EMEA hires, 2018 to 2026</p><p class="hero-n"><span data-count="89">89</span><small>%</small></p><p class="sub">of offers accepted</p></div></div>
+    <div class="qb"><div class="split"><p class="lab">How the 3,329 hires were made</p><div class="sb"><i class="d" style="--w:97.7"><span>Direct · 3,253</span></i><i class="a" style="--w:2.3"></i></div><p class="sbk"><b>2.3%</b> through agencies: 76 of 3,329</p></div>
+    <div class="tiles4"><div><span>FY 2025 · Team</span><b>11</b><small>recruiters delivering the record year</small></div><div><span>FY 2025 · Personal</span><b>34</b><small>specialist hires I placed myself</small></div><div><span>2018 to 2025</span><b>11</b><small>EMEA markets, up from London alone</small></div></div></div>
+  </div>
+  <div class="scene" data-scene="wim">
+    <div class="sh-top"><div><p class="lab">Women in management roles, EMEA</p><p class="hero-n"><span data-count="29.4" data-dec="1">29.4</span><small>%</small></p><p class="sub">in early 2025, up from 13% in 2018</p></div><div class="stats"><div><span>Since 2018</span><b>+126%</b><small>more than doubled</small></div></div></div>
+    <svg class="lc" viewBox="0 0 720 330" aria-label="Women in management: 13% in 2018 to 29.4% in 2025">
+  <line x1="40" x2="680" y1="300" y2="300"/><text x="0" y="304">0%</text><line x1="40" x2="680" y1="225.71428571428572" y2="225.71428571428572"/><text x="0" y="229.71428571428572">10%</text><line x1="40" x2="680" y1="151.42857142857144" y2="151.42857142857144"/><text x="0" y="155.42857142857144">20%</text><line x1="40" x2="680" y1="77.14285714285717" y2="77.14285714285717"/><text x="0" y="81.14285714285717">30%</text>
+  <path class="ar" d="M40,300 L40,203.4 L131.42857142857144,203.4 L222.85714285714286,188.6 L314.2857142857143,181.1 L405.7142857142857,181.1 L497.14285714285717,125.4 L588.5714285714286,83.1 L680,81.6 L680,300Z"/>
+  <path class="cv" pathLength="1" d="M40,203.4 L131.42857142857144,203.4 L222.85714285714286,188.6 L314.2857142857143,181.1 L405.7142857142857,181.1 L497.14285714285717,125.4 L588.5714285714286,83.1 L680,81.6"/>
+  <circle class="pt" style="--k:0" cx="40" cy="203.4" r="5"/><text class="vl" style="--k:0" x="40" y="187.4">13.0</text><text class="xl" x="40" y="324">2018</text><circle class="pt" style="--k:1" cx="131.42857142857144" cy="203.4" r="5"/><text class="vl" style="--k:1" x="131.42857142857144" y="187.4">13.0</text><text class="xl" x="131.42857142857144" y="324">2019</text><circle class="pt" style="--k:2" cx="222.85714285714286" cy="188.6" r="5"/><text class="vl" style="--k:2" x="222.85714285714286" y="172.6">15.0</text><text class="xl" x="222.85714285714286" y="324">2020</text><circle class="pt" style="--k:3" cx="314.2857142857143" cy="181.1" r="5"/><text class="vl" style="--k:3" x="314.2857142857143" y="165.1">16.0</text><text class="xl" x="314.2857142857143" y="324">2021</text><circle class="pt" style="--k:4" cx="405.7142857142857" cy="181.1" r="5"/><text class="vl" style="--k:4" x="405.7142857142857" y="165.1">16.0</text><text class="xl" x="405.7142857142857" y="324">2022</text><circle class="pt" style="--k:5" cx="497.14285714285717" cy="125.4" r="5"/><text class="vl" style="--k:5" x="497.14285714285717" y="109.4">23.5</text><text class="xl" x="497.14285714285717" y="324">2023</text><circle class="pt" style="--k:6" cx="588.5714285714286" cy="83.1" r="5"/><text class="vl" style="--k:6" x="588.5714285714286" y="67.1">29.2</text><text class="xl" x="588.5714285714286" y="324">2024</text><circle class="pt last" style="--k:7" cx="680" cy="81.6" r="7"/><text class="vl" style="--k:7" x="680" y="65.6">29.4</text><text class="xl" x="680" y="324">2025</text>
+</svg>
+  </div>
+  <div class="scene" data-scene="rep">
+    <div class="sh-top"><div><p class="lab">Women across all EMEA roles</p><p class="hero-n"><span data-count="32.1" data-dec="1">32.1</span><small>%</small></p><p class="sub">in 2025, up from 22.0% in 2018</p></div></div>
+    <div class="rep"><div class="rr" style="--ra:55;--rb:80.25;--k:0"><b>All EMEA roles</b><span class="rt"><i class="rl"></i><i class="rd f"></i><i class="rd t"></i></span><span class="rv"><small>22.0 →</small> 32.1%</span></div><div class="rr" style="--ra:60;--rb:80;--k:1"><b>IC level</b><span class="rt"><i class="rl"></i><i class="rd f"></i><i class="rd t"></i></span><span class="rv"><small>24.0 →</small> 32.0%</span></div><div class="rr" style="--ra:32.5;--rb:73.5;--k:2"><b>Management</b><span class="rt"><i class="rl"></i><i class="rd f"></i><i class="rd t"></i></span><span class="rv"><small>13.0 →</small> 29.4%</span></div><div class="rr" style="--ra:0;--rb:73.5;--k:3;--rm:66.25"><b>Tech &amp; R&amp;D management</b><span class="rt"><i class="rl"></i><i class="rd f"></i><i class="rd mid"></i><i class="rd t"></i></span><span class="rv"><small>0.0 →</small> 29.4%</span></div>
+  <div class="rax"><span></span><div><span style="left:0%">0%</span><span style="left:25%">10%</span><span style="left:50%">20%</span><span style="left:75%">30%</span><span style="left:100%">40%</span></div><span></span></div>
+  <p class="foot">Open marker: Tech &amp; R&amp;D management peaked in March 2025, then eased to 26.5% by mid-2025.</p></div>
+  </div>
+  <div class="scene" data-scene="award">
+    <div class="aw"><div class="awm"><img src="assets/awards/maple-leaf.png" alt=""></div><p class="lab">Cloudflare · 2021</p><p class="awt">Maple Leaf Award</p><p class="pill dk">First in Recruiting</p></div>
+  </div>
+</div></div>
+</div></section><section class="sec" id="built" data-sec="2" data-n="7" style="--n:7"><div class="pin">
+  <div class="lp">
+    <header class="sh"><p class="eb">03 · Built with AI</p><h2>Tools I’ve built.</h2><p>Internal tools at Cloudflare that remove manual recruiting work, and personal apps built to sharpen my agentic coding.</p></header>
+    <div class="vp"><div class="track"><article class="step" data-step="15"><p class="m when"><b>Cloudflare</b> · Internal tool</p><h4>Candidate Intelligence</h4><p class="sum">Popular roles can attract hundreds of applications at Cloudflare — many never seen by a hiring manager due to the volume. The Candidate Intelligence tool allows candidates to upload their CV and a role link; the tool then assesses their profile against the job requirements and, if there's a suitable fit, they can opt to share their details directly to the hiring team.</p></article><article class="step" data-step="16"><p class="m when"><b>Cloudflare</b> · Internal tool</p><h4>Job Builder</h4><p class="sum">Replaces an 11-page manual interview plan template with a guided flow that connects to Greenhouse via the Harvest API, pre-loads templates, and submits a fully configured job in minutes instead of days. Secured behind Cloudflare Access.</p></article><article class="step" data-step="17"><p class="m when"><b>Cloudflare</b> · Recruiter automation</p><h4>Relay</h4><p class="sum">Automates recruiter-to-recruiter handovers. Connects to Greenhouse via the Harvest API, imports role status with one tap, and generates a clean handover document that can be exported to PDF and shared immediately.</p></article><article class="step" data-step="18"><p class="m when"><b>Cloudflare</b> · Workshop · Feb 2026</p><h4>Coding Workshop</h4><p class="sum">Co-hosted a hands-on agentic coding workshop at Cloudflare's London office introducing non-technical employees to building with AI. Attendees used Windsurf to build their own personal and work-related projects in the session.</p></article><article class="step" data-step="19"><p class="m when"><b>Personal</b> · Mobile app</p><h4>Execue</h4><p class="sum">A React Native mobile app that lets users upload their CV and any job posting URL, then receive tailored role-fit analysis and detailed interview prep support.</p></article><article class="step" data-step="20"><p class="m when"><b>Personal</b> · Mobile app</p><h4>Pinr</h4><p class="sum">A React Native travel app that lets users pin their favourite travel photos on a live globe, connect with friends, explore new destinations, and play games. Live on the Google Play and Apple App stores.</p></article><article class="step" data-step="21"><p class="m when"><b>Personal</b> · Mobile app</p><h4>Ryval</h4><p class="sum">A React Native gym workout app that displays live heart rate during sessions when connected to a monitor. Compete against your own previous workouts or a friend's by overlaying heart rate data in real time. Android approved for Google Play; iOS in final development.</p></article></div></div>
+    <div class="ctl"><button type="button" class="arw" data-dir="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" class="arw" data-dir="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 3 5 5-5 5"/></svg></button>
+      <span class="ctr"><b>1</b> of 7</span><span class="dots"><button type="button" data-i="0" aria-label="1 of 7"></button><button type="button" data-i="1" aria-label="2 of 7"></button><button type="button" data-i="2" aria-label="3 of 7"></button><button type="button" data-i="3" aria-label="4 of 7"></button><button type="button" data-i="4" aria-label="5 of 7"></button><button type="button" data-i="5" aria-label="6 of 7"></button><button type="button" data-i="6" aria-label="7 of 7"></button></span>
+      <span class="hint">← → or swipe</span></div>
+  </div>
+  <div class="stage"><div class="sheet">
+  <div class="scene first" data-scene="proj">
+    <div class="sh-top"><div><p class="lab" data-p-lab></p><p class="hero-t" data-p-title></p></div><div class="pc"><b data-p-n>1</b><span>of 7</span></div></div>
+    <div class="devs"><div class="dev web" data-pi="0"><div class="bw"><div class="bb"><i></i><i></i><i></i><span>candidate-intel.cloudflare.io</span></div><div class="bs" data-cyc><img class="on" src="assets/apps/candidate-intel-start.jpg" alt="Candidate Intelligence start screen"><img src="assets/apps/candidate-intel-upload.jpg" alt="Candidate Intelligence upload screen"><img src="assets/apps/candidate-intel-result.jpg" alt="Candidate Intelligence match result"></div></div></div><div class="dev web" data-pi="1"><div class="bw"><div class="bb"><i></i><i></i><i></i><span>job-builder.cloudflare.io</span></div><div class="bs" data-cyc><img class="on" src="assets/apps/job-builder-overview.jpg" alt="Job Builder overview showing job basics and interview stages"><img src="assets/apps/job-builder-submit.jpg" alt="Job Builder review and submit screen"></div></div></div><div class="dev web" data-pi="2"><div class="bw"><div class="bb"><i></i><i></i><i></i><span>relay.cloudflare.io</span></div><div class="bs" data-cyc><img class="on" src="assets/apps/relay-import.jpg" alt="Relay import view showing roles pulled from Greenhouse"><img src="assets/apps/relay-handover.jpg" alt="Relay handover document with role status and candidate details"></div></div></div><div class="dev photo" data-pi="3"><div class="pp" data-cyc><img class="on" src="assets/apps/workshop-close.jpg" alt="Lee Sam co-hosting the agentic coding workshop at Cloudflare London"><img src="assets/apps/workshop-wide.jpg" alt="Attendees building projects during the agentic coding workshop"></div></div><div class="dev phone" data-pi="4"><div class="ph" style="--k:0"><div class="ps"><img src="assets/apps/execue-report.jpg" alt="Execue job match report"></div></div><div class="ph" style="--k:1"><div class="ps"><img src="assets/apps/execue-generating.jpg" alt="Execue generating analysis"></div></div><div class="ph" style="--k:2"><div class="ps"><img src="assets/apps/execue-home.jpg" alt="Execue home screen"></div></div></div><div class="dev phone" data-pi="5"><div class="ph" style="--k:0"><div class="ps"><img src="assets/apps/pinr-map.jpg" alt="Pinr map"></div></div><div class="ph" style="--k:1"><div class="ps"><img src="assets/apps/pinr-profile.jpg" alt="Pinr profile"></div></div><div class="ph" style="--k:2"><div class="ps"><img src="assets/apps/pinr-place.jpg" alt="Pinr destination detail"></div></div></div><div class="dev phone" data-pi="6"><div class="ph" style="--k:0"><div class="ps"><img src="assets/apps/ryval-workout.jpg" alt="Ryval workout"></div></div><div class="ph" style="--k:1"><div class="ps"><img src="assets/apps/ryval-home.jpg" alt="Ryval home dashboard"></div></div><div class="ph" style="--k:2"><div class="ps"><img src="assets/apps/ryval-detail.jpg" alt="Ryval workout detail"></div></div></div></div>
+  </div>
+</div></div>
+</div></section><section class="sec" id="beyond" data-sec="3" data-n="1" style="--n:1"><div class="pin">
+  <div class="lp">
+    <header class="sh"><p class="eb">04 · Beyond work</p><h2>Outside work.</h2></header>
+    <div class="vp"><div class="track"><article class="step tall" data-step="22"><h4>Travel and basketball</h4><p class="sum">Outside work, I make time for travel and usually have a trip planned.</p><p class="sum">A Milwaukee Bucks fan who has flown to Wisconsin to catch live games in person, and the proud owner of a Pomeranian called Max.</p></article></div></div>
+    
+  </div>
+  <div class="stage"><div class="sheet">
+  <div class="scene first" data-scene="beyond">
+    <div class="mos"><figure style="--k:0" class="f"><img src="assets/outside-work/busan.jpg" alt="Lee Sam overlooking the colourful hillside houses in Busan"><figcaption>Busan</figcaption></figure><figure style="--k:1" class=""><img src="assets/outside-work/bali.jpg" alt="Lee Sam standing above the coastline in Bali"><figcaption>Bali coastline</figcaption></figure><figure style="--k:2" class=""><img src="assets/outside-work/petra.jpg" alt="Lee Sam standing in front of Petra"><figcaption>Petra</figcaption></figure><figure style="--k:3" class=""><img src="assets/outside-work/rio.jpg" alt="Lee Sam sitting on the Escadaria Selaron steps in Rio"><figcaption>Rio de Janeiro</figcaption></figure><figure style="--k:4" class=""><img src="assets/outside-work/machu-picchu.jpg" alt="Lee Sam at Machu Picchu"><figcaption>Machu Picchu</figcaption></figure><figure style="--k:5" class=""><img src="assets/outside-work/fiserv-forum.jpg" alt="Lee Sam outside Fiserv Forum in Milwaukee"><figcaption>Fiserv Forum</figcaption></figure><figure style="--k:6" class=""><img src="assets/outside-work/bucks-tipoff.jpg" alt="Milwaukee Bucks tipoff at Fiserv Forum"><figcaption>Bucks tipoff</figcaption></figure><figure style="--k:7" class=""><img src="assets/outside-work/giannis-courtside.jpg" alt="Giannis Antetokounmpo courtside during a Milwaukee Bucks game"><figcaption>Courtside</figcaption></figure><figure style="--k:8" class=""><img src="assets/outside-work/broadcast-booth.jpg" alt="Lee Sam wearing a headset in a basketball broadcast booth"><figcaption>Broadcast booth</figcaption></figure></div>
+  </div></div></div>
+</div></section>
+<section class="final" id="contact"><div class="fin"><div><h2>Let’s <em>talk.</em></h2></div><div><p>For introductions, conversations or quiet enquiries about VP+ executive search, AI-era recruiting operations, and talent systems for companies being rebuilt around AI.</p>
+  <div class="row"><a class="w" href="mailto:lee.sam78@gmail.com">lee.sam78@gmail.com →</a><button type="button" data-copy>Copy email</button><a href="#top">Back to top</a></div></div></div></section>
+<dialog class="vw" aria-label="Full-size image"><img alt=""><button type="button" aria-label="Close" data-vclose>×</button></dialog>
+<footer class="foot-s"><span>© 2026 Lee Sam</span><span>London, UK</span></footer>
+</main>
+<script>
+const D={"cos":[{"name":"Cloudflare","years":"2018 — 2026","roles":[{"title":"Executive Recruiting","years":"Jan — Jul 2026","proofs":[]},{"title":"Head of Recruiting, EMEA","years":"2022 — 2026","proofs":[["318","FY 2023 hires"],["477","FY 2024 hires"],["599","FY 2025 hires"]]},{"title":"Recruiter to Manager","years":"2018 — 2022","proofs":[["IC → Lead","Progression path"],["GTM","Commercial hiring"],["Eng","Technical hiring"]]}]},{"name":"Okta","years":"2018","roles":[{"title":"Senior Recruiter","years":"2018","proofs":[["SaaS","Cloud software"],["EMEA","International scale"],["ID","Identity market"]]}]},{"name":"Snap","years":"2017","roles":[{"title":"Senior Business Recruiter","years":"2017","proofs":[["1st","Business recruiter outside US"],["EMEA","Strategic hiring"],["GTM","Commercial roles"]]}]},{"name":"Salesforce","years":"2015 — 2016","roles":[{"title":"Senior Recruiter","years":"2015 — 2016","proofs":[["EMEA","Multi-cloud coverage"],["PS","Professional Services"],["1:1:1","Community model"]]}]},{"name":"Twitter","years":"2013 — 2015","roles":[{"title":"Senior Recruiter","years":"2013 — 2015","proofs":[["EMEA","Regional coverage"],["Ads","Commercial hiring"],["Offer","Comp partnership"]]}]},{"name":"BoA Merrill Lynch","years":"2011 — 2013","roles":[{"title":"Technology Recruiter","years":"2011 — 2013","proofs":[["Tech","Infrastructure and risk"],["Direct","Sourcing channels"],["Markets","Financial services"]]}]},{"name":"EY","years":"2010 — 2011","roles":[{"title":"Recruiter, IT Advisory","years":"2010 — 2011","proofs":[["FY10","Headcount target"],["D&I","Racial diversity champion"],["Advisory","Transformation hiring"]]}]},{"name":"Hewlett Packard","years":"2007 — 2010","roles":[{"title":"In-House Recruiter","years":"2007 — 2010","proofs":[["98%","Direct recruitment in FY09"],["<38","Days time-to-hire"],["TSG","Technical Solutions Group"]]}]}],"steps":[{"sec":0,"scene":"career","ci":0,"ri":0},{"sec":0,"scene":"career","ci":0,"ri":1},{"sec":0,"scene":"career","ci":0,"ri":2},{"sec":0,"scene":"career","ci":1,"ri":0},{"sec":0,"scene":"career","ci":2,"ri":0},{"sec":0,"scene":"career","ci":3,"ri":0},{"sec":0,"scene":"career","ci":4,"ri":0},{"sec":0,"scene":"career","ci":5,"ri":0},{"sec":0,"scene":"career","ci":6,"ri":0},{"sec":0,"scene":"career","ci":7,"ri":0},{"sec":1,"scene":"hires"},{"sec":1,"scene":"quality"},{"sec":1,"scene":"wim"},{"sec":1,"scene":"rep"},{"sec":1,"scene":"award"},{"sec":2,"scene":"proj","pi":0},{"sec":2,"scene":"proj","pi":1},{"sec":2,"scene":"proj","pi":2},{"sec":2,"scene":"proj","pi":3},{"sec":2,"scene":"proj","pi":4},{"sec":2,"scene":"proj","pi":5},{"sec":2,"scene":"proj","pi":6},{"sec":3,"scene":"beyond"}],"projects":[{"title":"Candidate Intelligence","org":"Cloudflare","type":"Internal tool"},{"title":"Job Builder","org":"Cloudflare","type":"Internal tool"},{"title":"Relay","org":"Cloudflare","type":"Recruiter automation"},{"title":"Coding Workshop","org":"Cloudflare","type":"Workshop · Feb 2026"},{"title":"Execue","org":"Personal","type":"Mobile app"},{"title":"Pinr","org":"Personal","type":"Mobile app"},{"title":"Ryval","org":"Personal","type":"Mobile app"}]};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function count(el){const to=+el.dataset.count,dec=+(el.dataset.dec||0),t0=performance.now(),d=1300;if(RM){el.textContent=to.toLocaleString('en-GB',{minimumFractionDigits:dec,maximumFractionDigits:dec});return}
+ (function f(t){const p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=(to*e).toLocaleString('en-GB',{minimumFractionDigits:dec,maximumFractionDigits:dec});if(p<1)requestAnimationFrame(f)})(t0)}
+$$('[data-now]').forEach(count);
+let cyc=null;
+function swapText(el,txt){if(el.textContent===txt)return;el.textContent=txt;el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')}
+function setCareer(ci,ri){const c=D.cos[ci],r=c.roles[ri];
+ swapText($('[data-c-lab]'),c.name+' · '+r.title);swapText($('[data-c-hero]'),r.years.replace(' — ','–'));
+ $('[data-c-sub]').textContent=c.roles.length>1?'Role '+(c.roles.length-ri)+' of '+c.roles.length+' at '+c.name:c.name;
+ const st=$('[data-c-stats]');st.innerHTML=r.proofs.map(p=>'<div><span>'+p[1]+'</span><b>'+p[0]+'</b></div>').join('');st.classList.remove('swap');void st.offsetWidth;st.classList.add('swap');
+ $$('.grow').forEach(g=>{const on=+g.dataset.ci===ci;g.classList.toggle('on',on);g.querySelectorAll('.gbar').forEach(b=>b.classList.toggle('on',on&&+b.dataset.ri===ri))});
+ const row=$('.grow[data-ci="'+ci+'"]'),sel=$('.gsel');sel.style.height=row.offsetHeight+'px';sel.style.transform='translateY('+row.offsetTop+'px)'}
+function setProj(pi){const p=D.projects[pi];swapText($('[data-p-lab]'),p.org+' · '+p.type);swapText($('[data-p-title]'),p.title);$('[data-p-n]').textContent=pi+1;
+ $$('.dev').forEach(d=>d.classList.toggle('on',+d.dataset.pi===pi));}
+const DESK=matchMedia('(min-width:1080px) and (min-height:640px)'),secs=$$('.sec'),idx=secs.map(()=>-1);let active=-1;
+function fit(sec){const vp=sec.querySelector('.vp'),i=idx[+sec.dataset.sec];if(DESK.matches||i<0){vp.style.height='';return}vp.style.height=sec.querySelectorAll('.step')[i].offsetHeight+'px'}
+function go(si,i){const sec=secs[si],n=+sec.dataset.n;i=Math.max(0,Math.min(n-1,i));if(idx[si]===i)return;idx[si]=i;
+ const cards=[...sec.querySelectorAll('.step')],s=D.steps[+cards[i].dataset.step];
+ sec.querySelector('.track').style.transform='translateX(calc('+(-i)+' * (100% + 32px)))';fit(sec);
+ cards.forEach((c,j)=>c.classList.toggle('on',j===i));
+ const ctr=sec.querySelector('.ctr b');if(ctr){ctr.textContent=i+1;sec.querySelectorAll('.dots button').forEach((d,j)=>d.classList.toggle('on',j===i));
+  sec.querySelector('[data-dir="-1"]').disabled=i===0;sec.querySelector('[data-dir="1"]').disabled=i===n-1}
+ const sheet=sec.querySelector('.sheet'),t=sheet.querySelector('[data-scene="'+s.scene+'"]');
+ if(!t.classList.contains('on')){sheet.querySelectorAll('.scene.on').forEach(x=>x.classList.remove('on'));t.classList.add('on');t.querySelectorAll('[data-count]:not([data-now])').forEach(count)}
+ if(s.scene==='career')setCareer(s.ci,s.ri);if(s.scene==='proj')setProj(s.pi)}
+function step(si,i){const sec=secs[si],n=+sec.dataset.n;i=Math.max(0,Math.min(n-1,i));
+ go(si,i)}
+function tick(){let cur=-1;secs.forEach((sec,si)=>{if(sec.getBoundingClientRect().top<innerHeight*.5)cur=si});
+ const fin=$('#contact').getBoundingClientRect().top<innerHeight*.5;
+ if(cur>=0&&!fin&&idx[cur]<0)go(cur,0);
+ const a=fin?4:cur;if(a!==active){active=a;$$('[data-trk]').forEach((el,i)=>{el.classList.toggle('on',i===a);el.classList.toggle('done',i<a)});$$('.trk i b').forEach((b,i)=>b.style.width=i<a?'100%':'0')}}
+secs.forEach((sec,si)=>{sec.querySelectorAll('.arw').forEach(b=>b.addEventListener('click',()=>step(si,idx[si]+ +b.dataset.dir)));
+ sec.querySelectorAll('.dots button').forEach(b=>b.addEventListener('click',()=>step(si,+b.dataset.i)));
+ let acc=0,lock=0;sec.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)<=Math.abs(e.deltaY))return;e.preventDefault();if(lock)return;acc+=e.deltaX;if(Math.abs(acc)>40){step(si,idx[si]+(acc>0?1:-1));acc=0;lock=1;setTimeout(()=>lock=0,550)}},{passive:false});
+ let x0=null,y0=0;sec.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});sec.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)step(si,idx[si]+(dx<0?1:-1));x0=null});
+ sec.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>fit(sec)))});
+addEventListener('keydown',e=>{if($('.vw').open||active<0||active>3||e.target.closest('input,textarea'))return;if(e.key==='ArrowRight'){e.preventDefault();step(active,idx[active]+1)}if(e.key==='ArrowLeft'){e.preventDefault();step(active,idx[active]-1)}});
+let q=0;addEventListener('scroll',()=>{if(q)return;q=1;requestAnimationFrame(()=>{q=0;tick()})},{passive:true});
+addEventListener('resize',()=>{const i=idx[0];if(i>=0){const s=D.steps[+secs[0].querySelectorAll('.step')[i].dataset.step];setCareer(s.ci,s.ri)}secs.forEach(fit)});
+const vw=$('.vw');$$('.dev img,.mos img').forEach(im=>im.addEventListener('click',()=>{vw.querySelector('img').src=im.currentSrc||im.src;vw.querySelector('img').alt=im.alt;vw.showModal()}));
+vw.addEventListener('click',e=>{if(e.target===vw||e.target.closest('[data-vclose]'))vw.close()});
+tick();
+$('[data-copy]').addEventListener('click',e=>{navigator.clipboard&&navigator.clipboard.writeText('lee.sam78@gmail.com');e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy email',2000)});
+</script></body></html>
