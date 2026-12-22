@@ -8,9 +8,9 @@ const OUT = process.argv[2] || 'index.html';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // ---- career, newest first, with numeric spans for the chart (Cloudflare's three roles share one row)
-const SPAN = { cloudflare: [[2026.05, 2026.55], [2022, 2026.05], [2018.5, 2022]], okta: [[2018, 2018.5]], snap: [[2017, 2017.95]], salesforce: [[2015, 2016.4]], twitter: [[2013, 2015]], boa: [[2011, 2013]], ey: [[2010, 2011]], hp: [[2007, 2010]] };
+const SPAN = { cloudflare: [[2026.05, 2026.55], [2022, 2026.05], [2018.5, 2022]], okta: [[2018, 2018.5]], snap: [[2017, 2017.95]], salesforce: [[2015, 2016.4]], twitter: [[2013, 2015]], boa: [[2011, 2013]], ey: [[2010, 2011]], hp: [[2007.85, 2010]], scom: [[2006.5, 2007.85]] };
 const cos = [...companies].reverse().map(c => ({ ...c, roles: [...c.roles].reverse(), span: SPAN[c.key] }));
-const Y0 = 2007, Y1 = 2026.7, X = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2);
+const Y0 = 2006, Y1 = 2026.7, X = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2);
 
 // steps: every block on the left is one step, and names the scene the sheet shows
 const steps = [];
@@ -19,7 +19,7 @@ cos.forEach((c, ci) => c.roles.forEach((r, ri) => steps.push({ sec: 0, scene: 'c
 projects.forEach((p, pi) => steps.push({ sec: 2, scene: 'proj', pi, p }));
 steps.push({ sec: 3, scene: 'beyond' });
 
-const logo = c => `<span class="lg"><img src="${c.logo}" alt="" onerror="this.hidden=true"></span>`;
+const logo = c => c.logo ? `<span class="lg"><img src="${c.logo}" alt="" onerror="this.hidden=true"></span>` : `<span class="lg tx" aria-hidden="true">${c.fb}</span>`;
 
 // ---- left column
 const careerStep = (s, k) => {
@@ -44,7 +44,7 @@ const resStep = (s, k) => { const [e, h, p] = RS[s.scene]; return `<article clas
 const projStep = (s, k) => `<article class="step" data-step="${k}"><p class="m when"><b>${esc(s.p.org)}</b> · ${esc(s.p.type)}</p><h4>${esc(s.p.title)}</h4><p class="sum">${esc(s.p.text)}</p></article>`;
 const beyondStep = k => `<article class="step tall" data-step="${k}"><h4>Travel and basketball</h4><p class="sum">Outside work, I make time for travel and usually have a trip planned.</p><p class="sum">A Milwaukee Bucks fan who has flown to Wisconsin to catch live games in person, and the proud owner of a Pomeranian called Max.</p></article>`;
 const SEC = [
-  ['01', 'Career', 'Twenty years, newest first.', 'Eight companies, from in-house recruiter to Head of Recruiting for EMEA and executive search.'],
+  ['01', 'Career', 'Twenty years, newest first.', 'Nine companies, from agency recruiter to Head of Recruiting for EMEA and executive search.'],
   ['02', 'Results', 'Delivery, in numbers.', 'EMEA recruiting at Cloudflare, 2018 to 2025.'],
   ['03', 'Built with AI', 'Tools I’ve built.', 'Internal tools at Cloudflare that remove manual recruiting work, and personal apps built to sharpen my agentic coding.'],
   ['04', 'Beyond work', 'Outside work.', '']
@@ -63,7 +63,7 @@ const storyF = () => SEC.map((h, si) => { const mine = steps.map((st, k) => [st,
 </div></section>`; }).join('');
 
 // ---- right column: one sheet, one scene at a time
-const ticks = [2007, 2010, 2013, 2016, 2019, 2022, 2026];
+const ticks = [2006, 2010, 2013, 2016, 2019, 2022, 2026];
 const gantt = `<div class="gantt" style="--rows:${cos.length}">
   <div class="gx">${ticks.map(t => `<span style="left:${X(t)}%">${t}</span>`).join('')}</div>
   <i class="gsel"></i>
@@ -226,6 +226,7 @@ h1{margin-top:18px;font-weight:600;font-size:clamp(64px,7vw,108px);line-height:.
 .co{display:flex;align-items:center;gap:14px;margin-bottom:20px}
 .lg{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line),0 6px 14px -10px rgba(20,22,27,.4);overflow:hidden}
 .lg img{width:100%;height:100%;object-fit:contain;padding:6px}
+.lg.tx{font-weight:700;font-size:15px;letter-spacing:-.03em;color:var(--ink2)}.grow .lg.tx{font-size:11px}
 .co h3{font-weight:600;font-size:28px;letter-spacing:-.04em;line-height:1.05}
 .pill{display:inline-block;margin-left:auto;padding:6px 11px;border-radius:999px;background:var(--ink);color:#fff;font-size:12px;font-weight:500;white-space:nowrap}
 .when{color:var(--bi)}.when b{font-weight:600}
@@ -404,15 +405,15 @@ html:not(.js) .scene.first{opacity:1;visibility:visible;transform:none}
   <div class="glance">
     <div class="por"><img src="assets/lee-sam-hero.jpeg" alt="Lee Sam seated by a London office window"></div>
     <div class="gl">
-      <p class="lab">In recruiting, 2007 to 2026</p>
+      <p class="lab">In recruiting, 2006 to 2026</p>
       <p class="hero-n"><span data-count="20" data-now>20</span><small>years</small></p>
-      <p class="sub">across eight companies, most recently Cloudflare</p>
+      <p class="sub">across nine companies, most recently Cloudflare</p>
       <div class="gstats"><div><span>EMEA hires</span><b data-count="3329" data-now>3,329</b><small>2018 to 2025</small></div><div><span>Record year</span><b data-count="599" data-now>599</b><small>FY25 hires</small></div><div><span>Based</span><b class="txt">London</b><small>UK</small></div></div>
       <div class="recent"><p class="lab">Most recent roles</p>
         <ol>${cos[0].roles.map((x, k) => `<li style="--k:${k}"><span class="m">${esc(x.years)}</span><b>${esc(x.title)}</b><em>Cloudflare</em></li>`).join('')}</ol></div>
-      <div class="strip"><p class="lab">Career, 2007 to 2026</p>
+      <div class="strip"><p class="lab">Career, 2006 to 2026</p>
         <div class="st">${[...companies].map((c, k) => { const sp = SPAN[c.key], a = Math.min(...sp.map(s => s[0])), b = Math.max(...sp.map(s => s[1])); return `<i class="${c.key === 'cloudflare' ? 'cf' : ''}" style="--k:${k};left:${X(a)}%;width:calc(${(X(b) - X(a)).toFixed(2)}% - 3px)"></i>${['hp', 'twitter', 'snap', 'cloudflare'].includes(c.key) ? `<em class="${c.key === 'cloudflare' ? 'cf' : ''}" style="--k:${k};left:${((+X(a) + +X(b)) / 2).toFixed(1)}%">${c.key === 'hp' ? 'HP' : c.name}</em>` : ''}`; }).join('')}<span class="now" style="left:${X(2026.55)}%"></span></div>
-        <div class="ax"><span>2007</span><span>2013</span><span>2019</span><span>2026</span></div></div>
+        <div class="ax"><span>2006</span><span>2013</span><span>2020</span><span>2026</span></div></div>
     </div>
   </div>
 </section>

@@ -1,5 +1,13 @@
 // Site content: roles (oldest first; the page shows them newest first), projects and photos.
 export const companies = [
+  { key: 'scom', name: 'S Com Technology', years: '2006 — 2007', from: 2006, logo: '', cls: 'logo-scom', fb: 'SC', roles: [
+    { title: 'IT Recruitment Consultant', years: '2006 — 2007', from: 2006,
+      meta: 'S Com Technology · Agency recruiting · 2006 — 2007',
+      summary: 'Where I started: agency recruiting for technology roles, building a new client desk.',
+      proofs: [['6', 'Clients on a new desk'], ['£200k', 'Gross profit in year one'], ['Agency', 'IT recruiting']],
+      bullets: ['Top performer: built a new desk to 6 clients and £200k gross profit in the first year.',
+        'Recruited developers, System Administrators, Oracle DBAs, and other technical roles across client accounts.'],
+      noteTitle: 'First role', note: 'My first job in recruiting, before moving in-house at Hewlett Packard.' }] },
   { key: 'hp', name: 'Hewlett Packard', years: '2007 — 2010', from: 2007, logo: 'assets/logos/hp.svg', cls: 'logo-hp', fb: 'HP', roles: [
     { title: 'In-House Recruiter', years: '2007 — 2010', from: 2007,
       meta: 'Hewlett Packard · In-house recruiting · 2007 — 2010',

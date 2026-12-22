@@ -23,8 +23,8 @@ Chosen by Lee from two mockups (kept outside the repo in `~/talentbylee-mockups`
 
 **The idea.** Each section is one screen: words on the left, one picture on the right (a white sheet). Sections with several items move **sideways**: arrows, dots, a "3 of 10" counter, the ← → keys, a sideways trackpad swipe or a touch swipe. Scrolling down moves between sections (desktop snaps to each one). Nothing changes on its own: screens only change when the visitor acts (Lee, 20 Dec). A step tracker in the top bar fills as you go.
 
-- **Opening:** name, lede and two lines of facts (22 Dec 2026, replacing the "AI era" slogan at Lee's request), and a sheet with the portrait, "20 years", 3,329 / 599 / London, the three Cloudflare roles and a 2007–2026 career strip.
-- **01 Career, newest first** (Lee's request: most recent at the top). One screen per role (10). The sheet is a timeline chart, one row per company, newest at the top; the active role lights up, with its own proof tiles.
+- **Opening:** name, lede and two lines of facts (22 Dec 2026, replacing the "AI era" slogan at Lee's request), and a sheet with the portrait, "20 years", 3,329 / 599 / London, the three Cloudflare roles and a 2006–2026 career strip.
+- **01 Career, newest first** (Lee's request: most recent at the top). One screen per role (11; S Com Technology, 2006–2007, added 22 Dec 2026 to match the CV; no logo, so it shows "SC"). The sheet is a timeline chart, one row per company, newest at the top; the active role lights up, with its own proof tiles.
 - **02 Results:** five screens (hires and FY bars, offers accepted and direct vs agency, women in management line chart, representation dumbbells, Maple Leaf Award).
 - **03 Built with AI:** one screen per project (7). Web tools show their first screenshot in a browser frame; apps show three phones. Images open full size on click.
 - **04 Beyond work:** photo mosaic (opens full size). Then the ink "Let's talk." panel.
