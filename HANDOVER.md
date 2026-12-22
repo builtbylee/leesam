@@ -23,7 +23,7 @@ Chosen by Lee from two mockups (kept outside the repo in `~/talentbylee-mockups`
 
 **The idea.** Each section is one screen: words on the left, one picture on the right (a white sheet). Sections with several items move **sideways**: arrows, dots, a "3 of 10" counter, the ← → keys, a sideways trackpad swipe or a touch swipe. Scrolling down moves between sections (desktop snaps to each one). Nothing changes on its own: screens only change when the visitor acts (Lee, 20 Dec). A step tracker in the top bar fills as you go.
 
-- **Opening:** name, lede, the original two thesis paragraphs, and a sheet with the portrait, "20 years", 3,329 / 599 / London, the three Cloudflare roles and a 2007–2026 career strip.
+- **Opening:** name, lede and two lines of facts (22 Dec 2026, replacing the "AI era" slogan at Lee's request), and a sheet with the portrait, "20 years", 3,329 / 599 / London, the three Cloudflare roles and a 2007–2026 career strip.
 - **01 Career, newest first** (Lee's request: most recent at the top). One screen per role (10). The sheet is a timeline chart, one row per company, newest at the top; the active role lights up, with its own proof tiles.
 - **02 Results:** five screens (hires and FY bars, offers accepted and direct vs agency, women in management line chart, representation dumbbells, Maple Leaf Award).
 - **03 Built with AI:** one screen per project (7). Web tools show their first screenshot in a browser frame; apps show three phones. Images open full size on click.
@@ -49,7 +49,8 @@ The old `#2563eb` was rejected as too dark; don't bring it back.
 
 - Role content lives in `tools/site/content.mjs`, oldest first; the page reverses it so the newest is first. Timeline spans for the career chart are in `SPAN` in `build.mjs`.
 - Since 2026-10-27 the 2026 Executive Recruiting role is a compact one-liner (`brief: true` in `build.mjs`: date, title and one line, no proof row or details), matching the CV. Executive hiring is shown as a long-standing responsibility in the 2018–2022 and Head of Recruiting roles, and Job Builder / Candidate Intelligence sit under Head of Recruiting (built before Jan 2026, confirmed by Lee). Keep the real dates: Head of Recruiting ends Jan 2026, never extend it.
-- Women-in-management series (2018–2025): 13.0, 13.0, 15.0, 16.0, 16.0, 23.5, 29.2, 29.4 (`WIM` in `build.mjs`).
+- Women-in-management series (2018–2024): 13.0, 13.0, 15.0, 16.0, 16.0, 23.5, 29.2 (`WIM` in `build.mjs`). Source: "EMEA Gender Diversity Trends (2018–2025)" deck. Until 22 Dec 2026 the site also showed 29.4% for all management in 2025, but the deck's text gives 29.4% (March 2025) as the **Tech & R&D** management peak, 26.5% by mid-2025; the last all-management figure is 29.2% (January 2024). Don't bring 29.4% back for all management.
+- Hires, offers accepted and agency share all describe the same 3,329 EMEA hires, 2018 to 2025.
 - Representation rows (`REP` in `build.mjs`) sit on a 0–40% axis.
 - The dot-matrix EMEA and world maps were removed on 2026-09-25 (Lee: they took space without adding value); don't reintroduce them.
 

@@ -34,9 +34,9 @@ const careerStep = (s, k) => {
   </article>`;
 };
 const RS = {
-  hires: ['Volume', 'EMEA hires, 2018 to 2025', 'Every hire across Cloudflare EMEA while I led and then ran the team. FY25 was the region’s record year: 599 hires, up 26% on FY24.'],
+  hires: ['Volume', 'EMEA hires, 2018 to 2025', 'Every hire across Cloudflare EMEA in those years. I joined as the region’s only recruiter and went on to run the team. FY25 was the region’s record year: 599 hires, up 26% on FY24.'],
   quality: ['Quality', 'How the hires were made', 'Nine in ten offers accepted, and almost every hire made directly rather than through agencies. In FY25 the team was 11 recruiters, and I placed 34 specialist hires myself alongside leading it.'],
-  wim: ['Representation', 'Women in management', 'Representation of women in management roles more than doubled in seven years, from 13% in 2018 to 29.4% in early 2025.'],
+  wim: ['Representation', 'Women in management', 'Representation of women in management roles more than doubled, from 13% in 2018 to 29.2% in 2024.'],
   rep: ['Representation', 'How far each group moved', 'How: formal leadership targets (32% globally), expanded employee resource group partnerships, dedicated diversity-sourcing sprints, and a talent-advisor model that challenges non-inclusive interview panels.'],
   award: ['Recognition', 'Maple Leaf Award, 2021', 'The first member of the Recruiting team to receive Cloudflare’s internal recognition for outstanding contribution to the company.']
 };
@@ -45,7 +45,7 @@ const projStep = (s, k) => `<article class="step" data-step="${k}"><p class="m w
 const beyondStep = k => `<article class="step tall" data-step="${k}"><h4>Travel and basketball</h4><p class="sum">Outside work, I make time for travel and usually have a trip planned.</p><p class="sum">A Milwaukee Bucks fan who has flown to Wisconsin to catch live games in person, and the proud owner of a Pomeranian called Max.</p></article>`;
 const SEC = [
   ['01', 'Career', 'Twenty years, newest first.', 'Eight companies, from in-house recruiter to Head of Recruiting for EMEA and executive search.'],
-  ['02', 'Results', 'Delivery, in numbers.', 'EMEA recruiting at Cloudflare, 2018 to 2026.'],
+  ['02', 'Results', 'Delivery, in numbers.', 'EMEA recruiting at Cloudflare, 2018 to 2025.'],
   ['03', 'Built with AI', 'Tools I’ve built.', 'Internal tools at Cloudflare that remove manual recruiting work, and personal apps built to sharpen my agentic coding.'],
   ['04', 'Beyond work', 'Outside work.', '']
 ];
@@ -75,18 +75,18 @@ const projScene = (p, pi) => {
   if (p.kind === 'phone') return `<div class="dev phone" data-pi="${pi}">${p.imgs.map((im, k) => `<div class="ph" style="--k:${k}"><div class="ps"><img src="assets/apps/${im[0]}" alt="${esc(im[1])}"></div></div>`).join('')}</div>`;
   return `<div class="dev photo" data-pi="${pi}"><div class="pp" data-cyc>${p.imgs.map(img).join('')}</div></div>`;
 };
-const WIM = [[2018, 13.0], [2019, 13.0], [2020, 15.0], [2021, 16.0], [2022, 16.0], [2023, 23.5], [2024, 29.2], [2025, 29.4]];
-const lx = i => 40 + i * (680 - 40) / 7, ly = v => 300 - v / 35 * 260;
-const wimSvg = `<svg class="lc" viewBox="0 0 720 330" aria-label="Women in management: 13% in 2018 to 29.4% in 2025">
+const WIM = [[2018, 13.0], [2019, 13.0], [2020, 15.0], [2021, 16.0], [2022, 16.0], [2023, 23.5], [2024, 29.2]];
+const lx = i => 40 + i * (680 - 40) / 6, ly = v => 300 - v / 35 * 260;
+const wimSvg = `<svg class="lc" viewBox="0 0 720 330" aria-label="Women in management: 13% in 2018 to 29.2% in 2024">
   ${[0, 10, 20, 30].map(v => `<line x1="40" x2="680" y1="${ly(v)}" y2="${ly(v)}"/><text x="0" y="${ly(v) + 4}">${v}%</text>`).join('')}
-  <path class="ar" d="M${lx(0)},300 ${WIM.map((d, i) => `L${lx(i)},${ly(d[1]).toFixed(1)}`).join(' ')} L${lx(7)},300Z"/>
+  <path class="ar" d="M${lx(0)},300 ${WIM.map((d, i) => `L${lx(i)},${ly(d[1]).toFixed(1)}`).join(' ')} L${lx(6)},300Z"/>
   <path class="cv" pathLength="1" d="M${WIM.map((d, i) => `${lx(i)},${ly(d[1]).toFixed(1)}`).join(' L')}"/>
-  ${WIM.map((d, i) => `<circle class="pt${i === 7 ? ' last' : ''}" style="--k:${i}" cx="${lx(i)}" cy="${ly(d[1]).toFixed(1)}" r="${i === 7 ? 7 : 5}"/><text class="vl" style="--k:${i}" x="${lx(i)}" y="${(ly(d[1]) - 16).toFixed(1)}">${d[1].toFixed(1)}</text><text class="xl" x="${lx(i)}" y="324">${d[0]}</text>`).join('')}
+  ${WIM.map((d, i) => `<circle class="pt${i === 6 ? ' last' : ''}" style="--k:${i}" cx="${lx(i)}" cy="${ly(d[1]).toFixed(1)}" r="${i === 6 ? 7 : 5}"/><text class="vl" style="--k:${i}" x="${lx(i)}" y="${(ly(d[1]) - 16).toFixed(1)}">${d[1].toFixed(1)}</text><text class="xl" x="${lx(i)}" y="324">${d[0]}</text>`).join('')}
 </svg>`;
-const REP = [['All EMEA roles', 22.0, 32.1], ['IC level', 24.0, 32.0], ['Management', 13.0, 29.4], ['Tech & R&D management', 0, 29.4, 26.5]];
-const repHtml = `<div class="rep">${REP.map((r, k) => `<div class="rr" style="--ra:${r[1] * 2.5};--rb:${r[2] * 2.5};--k:${k}${r[3] != null ? `;--rm:${r[3] * 2.5}` : ''}"><b>${esc(r[0])}</b><span class="rt"><i class="rl"></i><i class="rd f"></i>${r[3] != null ? '<i class="rd mid"></i>' : ''}<i class="rd t"></i></span><span class="rv"><small>${r[1].toFixed(1)} →</small> ${r[2].toFixed(1)}%</span></div>`).join('')}
+const REP = [['All EMEA roles', 22.0, 32.1], ['IC level', 24.0, 32.0], ['Management, to 2024', 13.0, 29.2], ['Tech & R&D management', 0, 26.5, 29.4]];
+const repHtml = `<div class="rep">${REP.map((r, k) => `<div class="rr" style="--ra:${r[1] * 2.5};--rb:${r[2] * 2.5};--k:${k}${r[3] != null ? `;--rm:${r[3] * 2.5}` : ''}"><b>${esc(r[0])}</b><span class="rt"><i class="rl"></i><i class="rd f"></i>${r[3] != null ? '<i class="rd mid"></i>' : ''}<i class="rd t"></i></span><span class="rv"><small>${r[1] ? r[1].toFixed(1) : 'near 0'} →</small> ${r[2].toFixed(1)}%</span></div>`).join('')}
   <div class="rax"><span></span><div>${[0, 10, 20, 30, 40].map(t => `<span style="left:${t * 2.5}%">${t}%</span>`).join('')}</div><span></span></div>
-  <p class="foot">Open marker: Tech &amp; R&amp;D management peaked in March 2025, then eased to 26.5% by mid-2025.</p></div>`;
+  <p class="foot">Open marker: Tech &amp; R&amp;D management peaked at 29.4% in March 2025 and stood at 26.5% by mid-2025.</p></div>`;
 
 const SC = [`
   <div class="scene first" data-scene="career">
@@ -100,12 +100,12 @@ const SC = [`
     <div class="bars">${[['FY 23', 318], ['FY 24', 477], ['FY 25', 599]].map((b, k) => `<div class="bc${k === 2 ? ' pk' : ''}" style="--h:${(b[1] / 599 * 100).toFixed(1)};--k:${k}"><b>${b[1]}</b><i></i><span>${b[0]}</span></div>`).join('')}</div>
   </div>
   <div class="scene" data-scene="quality">
-    <div class="sh-top"><div><p class="lab">Offers accepted, all EMEA hires, 2018 to 2026</p><p class="hero-n"><span data-count="89">89</span><small>%</small></p><p class="sub">of offers accepted</p></div></div>
+    <div class="sh-top"><div><p class="lab">Offers accepted, all EMEA hires, 2018 to 2025</p><p class="hero-n"><span data-count="89">89</span><small>%</small></p><p class="sub">of offers accepted</p></div></div>
     <div class="qb"><div class="split"><p class="lab">How the 3,329 hires were made</p><div class="sb"><i class="d" style="--w:97.7"><span>Direct · 3,253</span></i><i class="a" style="--w:2.3"></i></div><p class="sbk"><b>2.3%</b> through agencies: 76 of 3,329</p></div>
     <div class="tiles4"><div><span>FY 2025 · Team</span><b>11</b><small>recruiters delivering the record year</small></div><div><span>FY 2025 · Personal</span><b>34</b><small>specialist hires I placed myself</small></div><div><span>2018 to 2025</span><b>11</b><small>EMEA markets, up from London alone</small></div></div></div>
   </div>
   <div class="scene" data-scene="wim">
-    <div class="sh-top"><div><p class="lab">Women in management roles, EMEA</p><p class="hero-n"><span data-count="29.4" data-dec="1">29.4</span><small>%</small></p><p class="sub">in early 2025, up from 13% in 2018</p></div><div class="stats"><div><span>Since 2018</span><b>+126%</b><small>more than doubled</small></div></div></div>
+    <div class="sh-top"><div><p class="lab">Women in management roles, EMEA</p><p class="hero-n"><span data-count="29.2" data-dec="1">29.2</span><small>%</small></p><p class="sub">in 2024, up from 13% in 2018</p></div><div class="stats"><div><span>Since 2018</span><b>+125%</b><small>more than doubled</small></div></div></div>
     ${wimSvg}
   </div>
   <div class="scene" data-scene="rep">
@@ -129,10 +129,10 @@ const DATA = { cos: cos.map(c => ({ name: c.name, years: c.years, roles: c.roles
 
 const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lee Sam — The recruiting leader for the AI era</title>
+<title>Lee Sam — Recruiting leader, formerly Head of Recruiting EMEA at Cloudflare</title>
 <meta name="description" content="Lee Sam — Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams at category-defining tech companies.">
 <link rel="canonical" href="https://talentbylee.com">
-<meta property="og:title" content="Lee Sam — The recruiting leader for the AI era">
+<meta property="og:title" content="Lee Sam — Recruiting leader, formerly Head of Recruiting EMEA at Cloudflare">
 <meta property="og:description" content="Talent acquisition and recruiting leadership, most recently at Cloudflare. Twenty years building teams across EMEA.">
 <meta property="og:type" content="website"><meta property="og:url" content="https://talentbylee.com">
 <meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#eceef2">
@@ -396,9 +396,9 @@ html:not(.js) .scene.first{opacity:1;visibility:visible;transform:none}
   <div class="ol">
     <p class="eb">London · Recruiting leadership</p>
     <h1>Lee Sam</h1>
-    <p class="lede">The recruiting leader for the AI era.</p>
-    <p class="th">Companies are rearchitecting for the AI era. The way they find, assess, and hire will change too.</p>
-    <p class="th">Navigating that shift requires an AI-native recruiting leader — one who understands both the work and the tools required to do it differently.</p>
+    <p class="lede">I took Cloudflare’s EMEA recruiting from one recruiter to a record 599 hires in a year.</p>
+    <p class="th">3,329 hires from 2018 to 2025. 89% of offers accepted. Only 2.3% came through agencies.</p>
+    <p class="th">I also build with AI: internal tools that cut manual work for Cloudflare’s recruiters, and apps of my own.</p>
     <div class="go"><a class="btn" href="#career">Start with the career <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 2v10M3 8l4 4 4-4"/></svg></a><small>or scroll</small></div>
   </div>
   <div class="glance">
@@ -406,7 +406,7 @@ html:not(.js) .scene.first{opacity:1;visibility:visible;transform:none}
     <div class="gl">
       <p class="lab">In recruiting, 2007 to 2026</p>
       <p class="hero-n"><span data-count="20" data-now>20</span><small>years</small></p>
-      <p class="sub">across eight technology companies, most recently Cloudflare</p>
+      <p class="sub">across eight companies, most recently Cloudflare</p>
       <div class="gstats"><div><span>EMEA hires</span><b data-count="3329" data-now>3,329</b><small>2018 to 2025</small></div><div><span>Record year</span><b data-count="599" data-now>599</b><small>FY25 hires</small></div><div><span>Based</span><b class="txt">London</b><small>UK</small></div></div>
       <div class="recent"><p class="lab">Most recent roles</p>
         <ol>${cos[0].roles.map((x, k) => `<li style="--k:${k}"><span class="m">${esc(x.years)}</span><b>${esc(x.title)}</b><em>Cloudflare</em></li>`).join('')}</ol></div>
